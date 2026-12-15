@@ -1,0 +1,7 @@
+# Shared tested versions, Ubuntu 22.04 / Python 3.10.
+# Existing machine: scripts/run_step1.sh uses the working system packages.
+numpy==1.21.5
+scipy==1.8.0
+matplotlib==3.5.1
+Pillow==9.0.1
+# Independent validation additionally uses Ubuntu python3-opencv (tested: 4.5.4).

@@ -1,0 +1,35 @@
+{
+  "seed": 20261125,
+  "imu": {
+    "gravity_mps2": 9.80665,
+    "gyro_constant_bias_degph": [12, -10, 15],
+    "gyro_gm_sigma_degph": 10,
+    "gyro_gm_correlation_s": 300,
+    "gyro_white_density_degps_sqrt_hz": 0.005,
+    "accel_constant_bias_mps2": [0.02, -0.015, 0.01],
+    "accel_gm_sigma_mps2": 0.005,
+    "accel_gm_correlation_s": 200,
+    "accel_white_density_mps2_sqrt_hz": 0.002,
+    "stationary_duration_s": 10800
+  },
+  "gnss": {
+    "white_sigma_enu_m": [1, 1, 1.8],
+    "multipath_sigma_enu_m": [2, 2, 3],
+    "multipath_correlation_s": 25
+  },
+  "camera": {
+    "width_px": 640,
+    "height_px": 480,
+    "fx_px": 320,
+    "fy_px": 320,
+    "cx_px": 320,
+    "cy_px": 240,
+    "distortion_k1_k2_p1_p2_k3": [-0.03, 0.005, 0.0002, -0.0002, 0],
+    "pixel_noise_sigma": 0.75,
+    "translation_body_m": [0.15, 0, 0.05],
+    "rotation_camera_to_body": [[0, 0, 1], [-1, 0, 0], [0, -1, 0]],
+    "min_depth_m": 1,
+    "max_range_m": 140,
+    "landmark_spacing_m": 4
+  }
+}

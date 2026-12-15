@@ -1,0 +1,3743 @@
+<?xml version='1.0' encoding='utf-8'?>
+<sdf version="1.9">
+  <world name="urban_canyon">
+    <plugin filename="gz-sim-physics-system" name="gz::sim::systems::Physics" />
+    <plugin filename="gz-sim-user-commands-system" name="gz::sim::systems::UserCommands" />
+    <plugin filename="gz-sim-scene-broadcaster-system" name="gz::sim::systems::SceneBroadcaster" />
+    <gravity>0 0 -9.80665</gravity>
+    <light name="sun" type="directional">
+      <direction>-0.45 -0.3 -0.85</direction>
+      <diffuse>1 1 1 1</diffuse>
+      <cast_shadows>true</cast_shadows>
+      <intensity>1.0</intensity>
+    </light>
+    <scene>
+      <ambient>0.55 0.55 0.55 1</ambient>
+      <background>0.70 0.82 0.93 1</background>
+      <grid>false</grid>
+      <shadows>true</shadows>
+    </scene>
+    <model name="city_ground">
+      <static>true</static>
+      <link name="link">
+        <collision name="ground_collision">
+          <geometry>
+            <box>
+              <size>2200.0 520 1</size>
+            </box>
+          </geometry>
+          <pose>975.0000000000001 60 -0.5 0 0 0</pose>
+        </collision>
+        <visual name="urban_ground">
+          <geometry>
+            <mesh>
+              <uri>model://city_assets/meshes/ground.dae</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>0.56 0.59 0.56 1</ambient>
+            <diffuse>0.56 0.59 0.56 1</diffuse>
+            <specular>0.08 0.08 0.08 1</specular>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <model name="building_0_-1">
+      <static>true</static>
+      <pose>65.0 -40.0 22.31029405299557 0 0 0</pose>
+      <link name="link">
+        <collision name="collision">
+          <geometry>
+            <box>
+              <size>44 30 44.62058810599114</size>
+            </box>
+          </geometry>
+        </collision>
+        <visual name="facade">
+          <geometry>
+            <mesh>
+              <uri>model://city_assets/meshes/building_000.dae</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>1 1 1 1</ambient>
+            <diffuse>1 1 1 1</diffuse>
+            <specular>0.08 0.08 0.08 1</specular>
+            <pbr>
+              <metal>
+                <albedo_map>model://city_assets/materials/textures/facade_0_12.png</albedo_map>
+                <roughness>.8</roughness>
+                <metalness>0</metalness>
+              </metal>
+            </pbr>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <model name="building_0_+1">
+      <static>true</static>
+      <pose>65.0 40.0 30.838393565730357 0 0 0</pose>
+      <link name="link">
+        <collision name="collision">
+          <geometry>
+            <box>
+              <size>44 30 61.67678713146071</size>
+            </box>
+          </geometry>
+        </collision>
+        <visual name="facade">
+          <geometry>
+            <mesh>
+              <uri>model://city_assets/meshes/building_001.dae</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>1 1 1 1</ambient>
+            <diffuse>1 1 1 1</diffuse>
+            <specular>0.08 0.08 0.08 1</specular>
+            <pbr>
+              <metal>
+                <albedo_map>model://city_assets/materials/textures/facade_2_18.png</albedo_map>
+                <roughness>.8</roughness>
+                <metalness>0</metalness>
+              </metal>
+            </pbr>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <model name="building_1_-1">
+      <static>true</static>
+      <pose>130.0 -40.0 27.644465421154475 0 0 0</pose>
+      <link name="link">
+        <collision name="collision">
+          <geometry>
+            <box>
+              <size>44 30 55.28893084230895</size>
+            </box>
+          </geometry>
+        </collision>
+        <visual name="facade">
+          <geometry>
+            <mesh>
+              <uri>model://city_assets/meshes/building_002.dae</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>1 1 1 1</ambient>
+            <diffuse>1 1 1 1</diffuse>
+            <specular>0.08 0.08 0.08 1</specular>
+            <pbr>
+              <metal>
+                <albedo_map>model://city_assets/materials/textures/facade_1_18.png</albedo_map>
+                <roughness>.8</roughness>
+                <metalness>0</metalness>
+              </metal>
+            </pbr>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <model name="building_1_+1">
+      <static>true</static>
+      <pose>130.0 40.0 25.854259751498887 0 0 0</pose>
+      <link name="link">
+        <collision name="collision">
+          <geometry>
+            <box>
+              <size>44 30 51.708519502997774</size>
+            </box>
+          </geometry>
+        </collision>
+        <visual name="facade">
+          <geometry>
+            <mesh>
+              <uri>model://city_assets/meshes/building_003.dae</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>1 1 1 1</ambient>
+            <diffuse>1 1 1 1</diffuse>
+            <specular>0.08 0.08 0.08 1</specular>
+            <pbr>
+              <metal>
+                <albedo_map>model://city_assets/materials/textures/facade_3_18.png</albedo_map>
+                <roughness>.8</roughness>
+                <metalness>0</metalness>
+              </metal>
+            </pbr>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <model name="building_2_-1">
+      <static>true</static>
+      <pose>195.0 -40.0 25.565970684728548 0 0 0</pose>
+      <link name="link">
+        <collision name="collision">
+          <geometry>
+            <box>
+              <size>44 30 51.131941369457095</size>
+            </box>
+          </geometry>
+        </collision>
+        <visual name="facade">
+          <geometry>
+            <mesh>
+              <uri>model://city_assets/meshes/building_004.dae</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>1 1 1 1</ambient>
+            <diffuse>1 1 1 1</diffuse>
+            <specular>0.08 0.08 0.08 1</specular>
+            <pbr>
+              <metal>
+                <albedo_map>model://city_assets/materials/textures/facade_2_18.png</albedo_map>
+                <roughness>.8</roughness>
+                <metalness>0</metalness>
+              </metal>
+            </pbr>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <model name="building_2_+1">
+      <static>true</static>
+      <pose>195.0 40.0 33.624587548285405 0 0 0</pose>
+      <link name="link">
+        <collision name="collision">
+          <geometry>
+            <box>
+              <size>44 30 67.24917509657081</size>
+            </box>
+          </geometry>
+        </collision>
+        <visual name="facade">
+          <geometry>
+            <mesh>
+              <uri>model://city_assets/meshes/building_005.dae</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>1 1 1 1</ambient>
+            <diffuse>1 1 1 1</diffuse>
+            <specular>0.08 0.08 0.08 1</specular>
+            <pbr>
+              <metal>
+                <albedo_map>model://city_assets/materials/textures/facade_4_18.png</albedo_map>
+                <roughness>.8</roughness>
+                <metalness>0</metalness>
+              </metal>
+            </pbr>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <model name="building_3_-1">
+      <static>true</static>
+      <pose>260.0 -40.0 35.74516097852772 0 0 0</pose>
+      <link name="link">
+        <collision name="collision">
+          <geometry>
+            <box>
+              <size>44 30 71.49032195705544</size>
+            </box>
+          </geometry>
+        </collision>
+        <visual name="facade">
+          <geometry>
+            <mesh>
+              <uri>model://city_assets/meshes/building_006.dae</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>1 1 1 1</ambient>
+            <diffuse>1 1 1 1</diffuse>
+            <specular>0.08 0.08 0.08 1</specular>
+            <pbr>
+              <metal>
+                <albedo_map>model://city_assets/materials/textures/facade_3_18.png</albedo_map>
+                <roughness>.8</roughness>
+                <metalness>0</metalness>
+              </metal>
+            </pbr>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <model name="building_3_+1">
+      <static>true</static>
+      <pose>260.0 40.0 22.2810340487264 0 0 0</pose>
+      <link name="link">
+        <collision name="collision">
+          <geometry>
+            <box>
+              <size>44 30 44.5620680974528</size>
+            </box>
+          </geometry>
+        </collision>
+        <visual name="facade">
+          <geometry>
+            <mesh>
+              <uri>model://city_assets/meshes/building_007.dae</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>1 1 1 1</ambient>
+            <diffuse>1 1 1 1</diffuse>
+            <specular>0.08 0.08 0.08 1</specular>
+            <pbr>
+              <metal>
+                <albedo_map>model://city_assets/materials/textures/facade_5_12.png</albedo_map>
+                <roughness>.8</roughness>
+                <metalness>0</metalness>
+              </metal>
+            </pbr>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <model name="building_4_-1">
+      <static>true</static>
+      <pose>325.0 -40.0 31.07651884967494 0 0 0</pose>
+      <link name="link">
+        <collision name="collision">
+          <geometry>
+            <box>
+              <size>44 30 62.15303769934988</size>
+            </box>
+          </geometry>
+        </collision>
+        <visual name="facade">
+          <geometry>
+            <mesh>
+              <uri>model://city_assets/meshes/building_008.dae</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>1 1 1 1</ambient>
+            <diffuse>1 1 1 1</diffuse>
+            <specular>0.08 0.08 0.08 1</specular>
+            <pbr>
+              <metal>
+                <albedo_map>model://city_assets/materials/textures/facade_4_18.png</albedo_map>
+                <roughness>.8</roughness>
+                <metalness>0</metalness>
+              </metal>
+            </pbr>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <model name="building_4_+1">
+      <static>true</static>
+      <pose>325.0 40.0 24.51860119607803 0 0 0</pose>
+      <link name="link">
+        <collision name="collision">
+          <geometry>
+            <box>
+              <size>44 30 49.03720239215606</size>
+            </box>
+          </geometry>
+        </collision>
+        <visual name="facade">
+          <geometry>
+            <mesh>
+              <uri>model://city_assets/meshes/building_009.dae</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>1 1 1 1</ambient>
+            <diffuse>1 1 1 1</diffuse>
+            <specular>0.08 0.08 0.08 1</specular>
+            <pbr>
+              <metal>
+                <albedo_map>model://city_assets/materials/textures/facade_0_18.png</albedo_map>
+                <roughness>.8</roughness>
+                <metalness>0</metalness>
+              </metal>
+            </pbr>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <model name="building_5_-1">
+      <static>true</static>
+      <pose>390.0 -40.0 36.88880070300422 0 0 0</pose>
+      <link name="link">
+        <collision name="collision">
+          <geometry>
+            <box>
+              <size>44 30 73.77760140600844</size>
+            </box>
+          </geometry>
+        </collision>
+        <visual name="facade">
+          <geometry>
+            <mesh>
+              <uri>model://city_assets/meshes/building_010.dae</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>1 1 1 1</ambient>
+            <diffuse>1 1 1 1</diffuse>
+            <specular>0.08 0.08 0.08 1</specular>
+            <pbr>
+              <metal>
+                <albedo_map>model://city_assets/materials/textures/facade_5_18.png</albedo_map>
+                <roughness>.8</roughness>
+                <metalness>0</metalness>
+              </metal>
+            </pbr>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <model name="building_5_+1">
+      <static>true</static>
+      <pose>390.0 40.0 36.01722796993965 0 0 0</pose>
+      <link name="link">
+        <collision name="collision">
+          <geometry>
+            <box>
+              <size>44 30 72.0344559398793</size>
+            </box>
+          </geometry>
+        </collision>
+        <visual name="facade">
+          <geometry>
+            <mesh>
+              <uri>model://city_assets/meshes/building_011.dae</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>1 1 1 1</ambient>
+            <diffuse>1 1 1 1</diffuse>
+            <specular>0.08 0.08 0.08 1</specular>
+            <pbr>
+              <metal>
+                <albedo_map>model://city_assets/materials/textures/facade_1_18.png</albedo_map>
+                <roughness>.8</roughness>
+                <metalness>0</metalness>
+              </metal>
+            </pbr>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <model name="building_6_-1">
+      <static>true</static>
+      <pose>455.0 -40.0 30.76360987667605 0 0 0</pose>
+      <link name="link">
+        <collision name="collision">
+          <geometry>
+            <box>
+              <size>44 30 61.5272197533521</size>
+            </box>
+          </geometry>
+        </collision>
+        <visual name="facade">
+          <geometry>
+            <mesh>
+              <uri>model://city_assets/meshes/building_012.dae</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>1 1 1 1</ambient>
+            <diffuse>1 1 1 1</diffuse>
+            <specular>0.08 0.08 0.08 1</specular>
+            <pbr>
+              <metal>
+                <albedo_map>model://city_assets/materials/textures/facade_0_18.png</albedo_map>
+                <roughness>.8</roughness>
+                <metalness>0</metalness>
+              </metal>
+            </pbr>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <model name="building_6_+1">
+      <static>true</static>
+      <pose>455.0 40.0 32.9255437959631 0 0 0</pose>
+      <link name="link">
+        <collision name="collision">
+          <geometry>
+            <box>
+              <size>44 30 65.8510875919262</size>
+            </box>
+          </geometry>
+        </collision>
+        <visual name="facade">
+          <geometry>
+            <mesh>
+              <uri>model://city_assets/meshes/building_013.dae</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>1 1 1 1</ambient>
+            <diffuse>1 1 1 1</diffuse>
+            <specular>0.08 0.08 0.08 1</specular>
+            <pbr>
+              <metal>
+                <albedo_map>model://city_assets/materials/textures/facade_2_18.png</albedo_map>
+                <roughness>.8</roughness>
+                <metalness>0</metalness>
+              </metal>
+            </pbr>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <model name="building_7_-1">
+      <static>true</static>
+      <pose>520.0 -39.456968704 28.530343381963508 0 0 0</pose>
+      <link name="link">
+        <collision name="collision">
+          <geometry>
+            <box>
+              <size>44 30 57.060686763927016</size>
+            </box>
+          </geometry>
+        </collision>
+        <visual name="facade">
+          <geometry>
+            <mesh>
+              <uri>model://city_assets/meshes/building_014.dae</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>1 1 1 1</ambient>
+            <diffuse>1 1 1 1</diffuse>
+            <specular>0.08 0.08 0.08 1</specular>
+            <pbr>
+              <metal>
+                <albedo_map>model://city_assets/materials/textures/facade_1_18.png</albedo_map>
+                <roughness>.8</roughness>
+                <metalness>0</metalness>
+              </metal>
+            </pbr>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <model name="building_7_+1">
+      <static>true</static>
+      <pose>520.0 40.543031296 34.27906227994804 0 0 0</pose>
+      <link name="link">
+        <collision name="collision">
+          <geometry>
+            <box>
+              <size>44 30 68.55812455989609</size>
+            </box>
+          </geometry>
+        </collision>
+        <visual name="facade">
+          <geometry>
+            <mesh>
+              <uri>model://city_assets/meshes/building_015.dae</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>1 1 1 1</ambient>
+            <diffuse>1 1 1 1</diffuse>
+            <specular>0.08 0.08 0.08 1</specular>
+            <pbr>
+              <metal>
+                <albedo_map>model://city_assets/materials/textures/facade_3_18.png</albedo_map>
+                <roughness>.8</roughness>
+                <metalness>0</metalness>
+              </metal>
+            </pbr>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <model name="building_8_-1">
+      <static>true</static>
+      <pose>585.0 -13.617897472000003 27.29504008990191 0 0 0</pose>
+      <link name="link">
+        <collision name="collision">
+          <geometry>
+            <box>
+              <size>44 30 54.59008017980382</size>
+            </box>
+          </geometry>
+        </collision>
+        <visual name="facade">
+          <geometry>
+            <mesh>
+              <uri>model://city_assets/meshes/building_016.dae</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>1 1 1 1</ambient>
+            <diffuse>1 1 1 1</diffuse>
+            <specular>0.08 0.08 0.08 1</specular>
+            <pbr>
+              <metal>
+                <albedo_map>model://city_assets/materials/textures/facade_2_18.png</albedo_map>
+                <roughness>.8</roughness>
+                <metalness>0</metalness>
+              </metal>
+            </pbr>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <model name="building_8_+1">
+      <static>true</static>
+      <pose>585.0 66.38210252799999 25.268030386304595 0 0 0</pose>
+      <link name="link">
+        <collision name="collision">
+          <geometry>
+            <box>
+              <size>44 30 50.53606077260919</size>
+            </box>
+          </geometry>
+        </collision>
+        <visual name="facade">
+          <geometry>
+            <mesh>
+              <uri>model://city_assets/meshes/building_017.dae</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>1 1 1 1</ambient>
+            <diffuse>1 1 1 1</diffuse>
+            <specular>0.08 0.08 0.08 1</specular>
+            <pbr>
+              <metal>
+                <albedo_map>model://city_assets/materials/textures/facade_4_18.png</albedo_map>
+                <roughness>.8</roughness>
+                <metalness>0</metalness>
+              </metal>
+            </pbr>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <model name="building_9_-1">
+      <static>true</static>
+      <pose>650.0 41.90719999999996 24.141135486752944 0 0 0</pose>
+      <link name="link">
+        <collision name="collision">
+          <geometry>
+            <box>
+              <size>44 30 48.28227097350589</size>
+            </box>
+          </geometry>
+        </collision>
+        <visual name="facade">
+          <geometry>
+            <mesh>
+              <uri>model://city_assets/meshes/building_018.dae</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>1 1 1 1</ambient>
+            <diffuse>1 1 1 1</diffuse>
+            <specular>0.08 0.08 0.08 1</specular>
+            <pbr>
+              <metal>
+                <albedo_map>model://city_assets/materials/textures/facade_3_12.png</albedo_map>
+                <roughness>.8</roughness>
+                <metalness>0</metalness>
+              </metal>
+            </pbr>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <model name="building_9_+1">
+      <static>true</static>
+      <pose>650.0 121.90719999999996 23.187161551602962 0 0 0</pose>
+      <link name="link">
+        <collision name="collision">
+          <geometry>
+            <box>
+              <size>44 30 46.374323103205924</size>
+            </box>
+          </geometry>
+        </collision>
+        <visual name="facade">
+          <geometry>
+            <mesh>
+              <uri>model://city_assets/meshes/building_019.dae</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>1 1 1 1</ambient>
+            <diffuse>1 1 1 1</diffuse>
+            <specular>0.08 0.08 0.08 1</specular>
+            <pbr>
+              <metal>
+                <albedo_map>model://city_assets/materials/textures/facade_5_12.png</albedo_map>
+                <roughness>.8</roughness>
+                <metalness>0</metalness>
+              </metal>
+            </pbr>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <model name="building_10_-1">
+      <static>true</static>
+      <pose>715.0 77.35996467200003 28.727611601887094 0 0 0</pose>
+      <link name="link">
+        <collision name="collision">
+          <geometry>
+            <box>
+              <size>44 30 57.45522320377419</size>
+            </box>
+          </geometry>
+        </collision>
+        <visual name="facade">
+          <geometry>
+            <mesh>
+              <uri>model://city_assets/meshes/building_020.dae</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>1 1 1 1</ambient>
+            <diffuse>1 1 1 1</diffuse>
+            <specular>0.08 0.08 0.08 1</specular>
+            <pbr>
+              <metal>
+                <albedo_map>model://city_assets/materials/textures/facade_4_18.png</albedo_map>
+                <roughness>.8</roughness>
+                <metalness>0</metalness>
+              </metal>
+            </pbr>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <model name="building_10_+1">
+      <static>true</static>
+      <pose>715.0 157.35996467200005 26.971873122661982 0 0 0</pose>
+      <link name="link">
+        <collision name="collision">
+          <geometry>
+            <box>
+              <size>44 30 53.943746245323965</size>
+            </box>
+          </geometry>
+        </collision>
+        <visual name="facade">
+          <geometry>
+            <mesh>
+              <uri>model://city_assets/meshes/building_021.dae</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>1 1 1 1</ambient>
+            <diffuse>1 1 1 1</diffuse>
+            <specular>0.08 0.08 0.08 1</specular>
+            <pbr>
+              <metal>
+                <albedo_map>model://city_assets/materials/textures/facade_0_18.png</albedo_map>
+                <roughness>.8</roughness>
+                <metalness>0</metalness>
+              </metal>
+            </pbr>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <model name="building_11_-1">
+      <static>true</static>
+      <pose>780.0 80.0 31.268841478743013 0 0 0</pose>
+      <link name="link">
+        <collision name="collision">
+          <geometry>
+            <box>
+              <size>44 30 62.53768295748603</size>
+            </box>
+          </geometry>
+        </collision>
+        <visual name="facade">
+          <geometry>
+            <mesh>
+              <uri>model://city_assets/meshes/building_022.dae</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>1 1 1 1</ambient>
+            <diffuse>1 1 1 1</diffuse>
+            <specular>0.08 0.08 0.08 1</specular>
+            <pbr>
+              <metal>
+                <albedo_map>model://city_assets/materials/textures/facade_5_18.png</albedo_map>
+                <roughness>.8</roughness>
+                <metalness>0</metalness>
+              </metal>
+            </pbr>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <model name="building_11_+1">
+      <static>true</static>
+      <pose>780.0 160.0 19.237548923785923 0 0 0</pose>
+      <link name="link">
+        <collision name="collision">
+          <geometry>
+            <box>
+              <size>44 30 38.475097847571845</size>
+            </box>
+          </geometry>
+        </collision>
+        <visual name="facade">
+          <geometry>
+            <mesh>
+              <uri>model://city_assets/meshes/building_023.dae</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>1 1 1 1</ambient>
+            <diffuse>1 1 1 1</diffuse>
+            <specular>0.08 0.08 0.08 1</specular>
+            <pbr>
+              <metal>
+                <albedo_map>model://city_assets/materials/textures/facade_1_12.png</albedo_map>
+                <roughness>.8</roughness>
+                <metalness>0</metalness>
+              </metal>
+            </pbr>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <model name="building_12_-1">
+      <static>true</static>
+      <pose>845.0 80.0 27.282485178466334 0 0 0</pose>
+      <link name="link">
+        <collision name="collision">
+          <geometry>
+            <box>
+              <size>44 30 54.56497035693267</size>
+            </box>
+          </geometry>
+        </collision>
+        <visual name="facade">
+          <geometry>
+            <mesh>
+              <uri>model://city_assets/meshes/building_024.dae</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>1 1 1 1</ambient>
+            <diffuse>1 1 1 1</diffuse>
+            <specular>0.08 0.08 0.08 1</specular>
+            <pbr>
+              <metal>
+                <albedo_map>model://city_assets/materials/textures/facade_0_18.png</albedo_map>
+                <roughness>.8</roughness>
+                <metalness>0</metalness>
+              </metal>
+            </pbr>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <model name="building_12_+1">
+      <static>true</static>
+      <pose>845.0 160.0 25.755844820949243 0 0 0</pose>
+      <link name="link">
+        <collision name="collision">
+          <geometry>
+            <box>
+              <size>44 30 51.511689641898485</size>
+            </box>
+          </geometry>
+        </collision>
+        <visual name="facade">
+          <geometry>
+            <mesh>
+              <uri>model://city_assets/meshes/building_025.dae</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>1 1 1 1</ambient>
+            <diffuse>1 1 1 1</diffuse>
+            <specular>0.08 0.08 0.08 1</specular>
+            <pbr>
+              <metal>
+                <albedo_map>model://city_assets/materials/textures/facade_2_18.png</albedo_map>
+                <roughness>.8</roughness>
+                <metalness>0</metalness>
+              </metal>
+            </pbr>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <model name="building_13_-1">
+      <static>true</static>
+      <pose>910.0 80.0 22.614855597623748 0 0 0</pose>
+      <link name="link">
+        <collision name="collision">
+          <geometry>
+            <box>
+              <size>44 30 45.229711195247496</size>
+            </box>
+          </geometry>
+        </collision>
+        <visual name="facade">
+          <geometry>
+            <mesh>
+              <uri>model://city_assets/meshes/building_026.dae</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>1 1 1 1</ambient>
+            <diffuse>1 1 1 1</diffuse>
+            <specular>0.08 0.08 0.08 1</specular>
+            <pbr>
+              <metal>
+                <albedo_map>model://city_assets/materials/textures/facade_1_12.png</albedo_map>
+                <roughness>.8</roughness>
+                <metalness>0</metalness>
+              </metal>
+            </pbr>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <model name="building_13_+1">
+      <static>true</static>
+      <pose>910.0 160.0 30.005018613611977 0 0 0</pose>
+      <link name="link">
+        <collision name="collision">
+          <geometry>
+            <box>
+              <size>44 30 60.010037227223954</size>
+            </box>
+          </geometry>
+        </collision>
+        <visual name="facade">
+          <geometry>
+            <mesh>
+              <uri>model://city_assets/meshes/building_027.dae</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>1 1 1 1</ambient>
+            <diffuse>1 1 1 1</diffuse>
+            <specular>0.08 0.08 0.08 1</specular>
+            <pbr>
+              <metal>
+                <albedo_map>model://city_assets/materials/textures/facade_3_18.png</albedo_map>
+                <roughness>.8</roughness>
+                <metalness>0</metalness>
+              </metal>
+            </pbr>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <model name="building_14_-1">
+      <static>true</static>
+      <pose>975.0 80.0 27.053293385086924 0 0 0</pose>
+      <link name="link">
+        <collision name="collision">
+          <geometry>
+            <box>
+              <size>44 30 54.10658677017385</size>
+            </box>
+          </geometry>
+        </collision>
+        <visual name="facade">
+          <geometry>
+            <mesh>
+              <uri>model://city_assets/meshes/building_028.dae</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>1 1 1 1</ambient>
+            <diffuse>1 1 1 1</diffuse>
+            <specular>0.08 0.08 0.08 1</specular>
+            <pbr>
+              <metal>
+                <albedo_map>model://city_assets/materials/textures/facade_2_18.png</albedo_map>
+                <roughness>.8</roughness>
+                <metalness>0</metalness>
+              </metal>
+            </pbr>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <model name="building_14_+1">
+      <static>true</static>
+      <pose>975.0 160.0 24.54984281928527 0 0 0</pose>
+      <link name="link">
+        <collision name="collision">
+          <geometry>
+            <box>
+              <size>44 30 49.09968563857054</size>
+            </box>
+          </geometry>
+        </collision>
+        <visual name="facade">
+          <geometry>
+            <mesh>
+              <uri>model://city_assets/meshes/building_029.dae</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>1 1 1 1</ambient>
+            <diffuse>1 1 1 1</diffuse>
+            <specular>0.08 0.08 0.08 1</specular>
+            <pbr>
+              <metal>
+                <albedo_map>model://city_assets/materials/textures/facade_4_18.png</albedo_map>
+                <roughness>.8</roughness>
+                <metalness>0</metalness>
+              </metal>
+            </pbr>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <model name="building_15_-1">
+      <static>true</static>
+      <pose>1040.0 80.0 22.87419824287006 0 0 0</pose>
+      <link name="link">
+        <collision name="collision">
+          <geometry>
+            <box>
+              <size>44 30 45.74839648574012</size>
+            </box>
+          </geometry>
+        </collision>
+        <visual name="facade">
+          <geometry>
+            <mesh>
+              <uri>model://city_assets/meshes/building_030.dae</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>1 1 1 1</ambient>
+            <diffuse>1 1 1 1</diffuse>
+            <specular>0.08 0.08 0.08 1</specular>
+            <pbr>
+              <metal>
+                <albedo_map>model://city_assets/materials/textures/facade_3_12.png</albedo_map>
+                <roughness>.8</roughness>
+                <metalness>0</metalness>
+              </metal>
+            </pbr>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <model name="building_15_+1">
+      <static>true</static>
+      <pose>1040.0 160.0 35.180545058055316 0 0 0</pose>
+      <link name="link">
+        <collision name="collision">
+          <geometry>
+            <box>
+              <size>44 30 70.36109011611063</size>
+            </box>
+          </geometry>
+        </collision>
+        <visual name="facade">
+          <geometry>
+            <mesh>
+              <uri>model://city_assets/meshes/building_031.dae</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>1 1 1 1</ambient>
+            <diffuse>1 1 1 1</diffuse>
+            <specular>0.08 0.08 0.08 1</specular>
+            <pbr>
+              <metal>
+                <albedo_map>model://city_assets/materials/textures/facade_5_18.png</albedo_map>
+                <roughness>.8</roughness>
+                <metalness>0</metalness>
+              </metal>
+            </pbr>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <model name="building_16_-1">
+      <static>true</static>
+      <pose>1105.0 80.0 33.753052837146505 0 0 0</pose>
+      <link name="link">
+        <collision name="collision">
+          <geometry>
+            <box>
+              <size>44 30 67.50610567429301</size>
+            </box>
+          </geometry>
+        </collision>
+        <visual name="facade">
+          <geometry>
+            <mesh>
+              <uri>model://city_assets/meshes/building_032.dae</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>1 1 1 1</ambient>
+            <diffuse>1 1 1 1</diffuse>
+            <specular>0.08 0.08 0.08 1</specular>
+            <pbr>
+              <metal>
+                <albedo_map>model://city_assets/materials/textures/facade_4_18.png</albedo_map>
+                <roughness>.8</roughness>
+                <metalness>0</metalness>
+              </metal>
+            </pbr>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <model name="building_16_+1">
+      <static>true</static>
+      <pose>1105.0 160.0 30.22412901867211 0 0 0</pose>
+      <link name="link">
+        <collision name="collision">
+          <geometry>
+            <box>
+              <size>44 30 60.44825803734422</size>
+            </box>
+          </geometry>
+        </collision>
+        <visual name="facade">
+          <geometry>
+            <mesh>
+              <uri>model://city_assets/meshes/building_033.dae</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>1 1 1 1</ambient>
+            <diffuse>1 1 1 1</diffuse>
+            <specular>0.08 0.08 0.08 1</specular>
+            <pbr>
+              <metal>
+                <albedo_map>model://city_assets/materials/textures/facade_0_18.png</albedo_map>
+                <roughness>.8</roughness>
+                <metalness>0</metalness>
+              </metal>
+            </pbr>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <model name="building_17_-1">
+      <static>true</static>
+      <pose>1170.0 80.0 25.384360705344903 0 0 0</pose>
+      <link name="link">
+        <collision name="collision">
+          <geometry>
+            <box>
+              <size>44 30 50.76872141068981</size>
+            </box>
+          </geometry>
+        </collision>
+        <visual name="facade">
+          <geometry>
+            <mesh>
+              <uri>model://city_assets/meshes/building_034.dae</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>1 1 1 1</ambient>
+            <diffuse>1 1 1 1</diffuse>
+            <specular>0.08 0.08 0.08 1</specular>
+            <pbr>
+              <metal>
+                <albedo_map>model://city_assets/materials/textures/facade_5_18.png</albedo_map>
+                <roughness>.8</roughness>
+                <metalness>0</metalness>
+              </metal>
+            </pbr>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <model name="building_17_+1">
+      <static>true</static>
+      <pose>1170.0 160.0 36.51616613312349 0 0 0</pose>
+      <link name="link">
+        <collision name="collision">
+          <geometry>
+            <box>
+              <size>44 30 73.03233226624698</size>
+            </box>
+          </geometry>
+        </collision>
+        <visual name="facade">
+          <geometry>
+            <mesh>
+              <uri>model://city_assets/meshes/building_035.dae</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>1 1 1 1</ambient>
+            <diffuse>1 1 1 1</diffuse>
+            <specular>0.08 0.08 0.08 1</specular>
+            <pbr>
+              <metal>
+                <albedo_map>model://city_assets/materials/textures/facade_1_18.png</albedo_map>
+                <roughness>.8</roughness>
+                <metalness>0</metalness>
+              </metal>
+            </pbr>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <model name="building_18_-1">
+      <static>true</static>
+      <pose>1235.0 77.359964672 29.422481428297093 0 0 0</pose>
+      <link name="link">
+        <collision name="collision">
+          <geometry>
+            <box>
+              <size>44 30 58.84496285659419</size>
+            </box>
+          </geometry>
+        </collision>
+        <visual name="facade">
+          <geometry>
+            <mesh>
+              <uri>model://city_assets/meshes/building_036.dae</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>1 1 1 1</ambient>
+            <diffuse>1 1 1 1</diffuse>
+            <specular>0.08 0.08 0.08 1</specular>
+            <pbr>
+              <metal>
+                <albedo_map>model://city_assets/materials/textures/facade_0_18.png</albedo_map>
+                <roughness>.8</roughness>
+                <metalness>0</metalness>
+              </metal>
+            </pbr>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <model name="building_18_+1">
+      <static>true</static>
+      <pose>1235.0 157.359964672 27.006110682969112 0 0 0</pose>
+      <link name="link">
+        <collision name="collision">
+          <geometry>
+            <box>
+              <size>44 30 54.012221365938224</size>
+            </box>
+          </geometry>
+        </collision>
+        <visual name="facade">
+          <geometry>
+            <mesh>
+              <uri>model://city_assets/meshes/building_037.dae</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>1 1 1 1</ambient>
+            <diffuse>1 1 1 1</diffuse>
+            <specular>0.08 0.08 0.08 1</specular>
+            <pbr>
+              <metal>
+                <albedo_map>model://city_assets/materials/textures/facade_2_18.png</albedo_map>
+                <roughness>.8</roughness>
+                <metalness>0</metalness>
+              </metal>
+            </pbr>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <model name="building_19_-1">
+      <static>true</static>
+      <pose>1300.0 41.90719999999999 35.6583175815781 0 0 0</pose>
+      <link name="link">
+        <collision name="collision">
+          <geometry>
+            <box>
+              <size>44 30 71.3166351631562</size>
+            </box>
+          </geometry>
+        </collision>
+        <visual name="facade">
+          <geometry>
+            <mesh>
+              <uri>model://city_assets/meshes/building_038.dae</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>1 1 1 1</ambient>
+            <diffuse>1 1 1 1</diffuse>
+            <specular>0.08 0.08 0.08 1</specular>
+            <pbr>
+              <metal>
+                <albedo_map>model://city_assets/materials/textures/facade_1_18.png</albedo_map>
+                <roughness>.8</roughness>
+                <metalness>0</metalness>
+              </metal>
+            </pbr>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <model name="building_19_+1">
+      <static>true</static>
+      <pose>1300.0 121.90719999999999 24.907823372184453 0 0 0</pose>
+      <link name="link">
+        <collision name="collision">
+          <geometry>
+            <box>
+              <size>44 30 49.815646744368905</size>
+            </box>
+          </geometry>
+        </collision>
+        <visual name="facade">
+          <geometry>
+            <mesh>
+              <uri>model://city_assets/meshes/building_039.dae</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>1 1 1 1</ambient>
+            <diffuse>1 1 1 1</diffuse>
+            <specular>0.08 0.08 0.08 1</specular>
+            <pbr>
+              <metal>
+                <albedo_map>model://city_assets/materials/textures/facade_3_18.png</albedo_map>
+                <roughness>.8</roughness>
+                <metalness>0</metalness>
+              </metal>
+            </pbr>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <model name="building_20_-1">
+      <static>true</static>
+      <pose>1365.0 -13.617897472000003 31.87590509747499 0 0 0</pose>
+      <link name="link">
+        <collision name="collision">
+          <geometry>
+            <box>
+              <size>44 30 63.75181019494998</size>
+            </box>
+          </geometry>
+        </collision>
+        <visual name="facade">
+          <geometry>
+            <mesh>
+              <uri>model://city_assets/meshes/building_040.dae</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>1 1 1 1</ambient>
+            <diffuse>1 1 1 1</diffuse>
+            <specular>0.08 0.08 0.08 1</specular>
+            <pbr>
+              <metal>
+                <albedo_map>model://city_assets/materials/textures/facade_2_18.png</albedo_map>
+                <roughness>.8</roughness>
+                <metalness>0</metalness>
+              </metal>
+            </pbr>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <model name="building_20_+1">
+      <static>true</static>
+      <pose>1365.0 66.38210252799999 24.805676054353846 0 0 0</pose>
+      <link name="link">
+        <collision name="collision">
+          <geometry>
+            <box>
+              <size>44 30 49.61135210870769</size>
+            </box>
+          </geometry>
+        </collision>
+        <visual name="facade">
+          <geometry>
+            <mesh>
+              <uri>model://city_assets/meshes/building_041.dae</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>1 1 1 1</ambient>
+            <diffuse>1 1 1 1</diffuse>
+            <specular>0.08 0.08 0.08 1</specular>
+            <pbr>
+              <metal>
+                <albedo_map>model://city_assets/materials/textures/facade_4_18.png</albedo_map>
+                <roughness>.8</roughness>
+                <metalness>0</metalness>
+              </metal>
+            </pbr>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <model name="building_21_-1">
+      <static>true</static>
+      <pose>1430.0 -39.456968703999955 23.8387313567683 0 0 0</pose>
+      <link name="link">
+        <collision name="collision">
+          <geometry>
+            <box>
+              <size>44 30 47.6774627135366</size>
+            </box>
+          </geometry>
+        </collision>
+        <visual name="facade">
+          <geometry>
+            <mesh>
+              <uri>model://city_assets/meshes/building_042.dae</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>1 1 1 1</ambient>
+            <diffuse>1 1 1 1</diffuse>
+            <specular>0.08 0.08 0.08 1</specular>
+            <pbr>
+              <metal>
+                <albedo_map>model://city_assets/materials/textures/facade_3_12.png</albedo_map>
+                <roughness>.8</roughness>
+                <metalness>0</metalness>
+              </metal>
+            </pbr>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <model name="building_21_+1">
+      <static>true</static>
+      <pose>1430.0 40.543031296000045 31.965556455765828 0 0 0</pose>
+      <link name="link">
+        <collision name="collision">
+          <geometry>
+            <box>
+              <size>44 30 63.931112911531656</size>
+            </box>
+          </geometry>
+        </collision>
+        <visual name="facade">
+          <geometry>
+            <mesh>
+              <uri>model://city_assets/meshes/building_043.dae</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>1 1 1 1</ambient>
+            <diffuse>1 1 1 1</diffuse>
+            <specular>0.08 0.08 0.08 1</specular>
+            <pbr>
+              <metal>
+                <albedo_map>model://city_assets/materials/textures/facade_5_18.png</albedo_map>
+                <roughness>.8</roughness>
+                <metalness>0</metalness>
+              </metal>
+            </pbr>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <model name="building_22_-1">
+      <static>true</static>
+      <pose>1495.0 -40.0 23.21600160978612 0 0 0</pose>
+      <link name="link">
+        <collision name="collision">
+          <geometry>
+            <box>
+              <size>44 30 46.43200321957224</size>
+            </box>
+          </geometry>
+        </collision>
+        <visual name="facade">
+          <geometry>
+            <mesh>
+              <uri>model://city_assets/meshes/building_044.dae</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>1 1 1 1</ambient>
+            <diffuse>1 1 1 1</diffuse>
+            <specular>0.08 0.08 0.08 1</specular>
+            <pbr>
+              <metal>
+                <albedo_map>model://city_assets/materials/textures/facade_4_12.png</albedo_map>
+                <roughness>.8</roughness>
+                <metalness>0</metalness>
+              </metal>
+            </pbr>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <model name="building_22_+1">
+      <static>true</static>
+      <pose>1495.0 40.0 28.122540975220296 0 0 0</pose>
+      <link name="link">
+        <collision name="collision">
+          <geometry>
+            <box>
+              <size>44 30 56.24508195044059</size>
+            </box>
+          </geometry>
+        </collision>
+        <visual name="facade">
+          <geometry>
+            <mesh>
+              <uri>model://city_assets/meshes/building_045.dae</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>1 1 1 1</ambient>
+            <diffuse>1 1 1 1</diffuse>
+            <specular>0.08 0.08 0.08 1</specular>
+            <pbr>
+              <metal>
+                <albedo_map>model://city_assets/materials/textures/facade_0_18.png</albedo_map>
+                <roughness>.8</roughness>
+                <metalness>0</metalness>
+              </metal>
+            </pbr>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <model name="building_23_-1">
+      <static>true</static>
+      <pose>1560.0 -40.0 29.73052638088029 0 0 0</pose>
+      <link name="link">
+        <collision name="collision">
+          <geometry>
+            <box>
+              <size>44 30 59.46105276176058</size>
+            </box>
+          </geometry>
+        </collision>
+        <visual name="facade">
+          <geometry>
+            <mesh>
+              <uri>model://city_assets/meshes/building_046.dae</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>1 1 1 1</ambient>
+            <diffuse>1 1 1 1</diffuse>
+            <specular>0.08 0.08 0.08 1</specular>
+            <pbr>
+              <metal>
+                <albedo_map>model://city_assets/materials/textures/facade_5_18.png</albedo_map>
+                <roughness>.8</roughness>
+                <metalness>0</metalness>
+              </metal>
+            </pbr>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <model name="building_23_+1">
+      <static>true</static>
+      <pose>1560.0 40.0 22.494767747957482 0 0 0</pose>
+      <link name="link">
+        <collision name="collision">
+          <geometry>
+            <box>
+              <size>44 30 44.989535495914964</size>
+            </box>
+          </geometry>
+        </collision>
+        <visual name="facade">
+          <geometry>
+            <mesh>
+              <uri>model://city_assets/meshes/building_047.dae</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>1 1 1 1</ambient>
+            <diffuse>1 1 1 1</diffuse>
+            <specular>0.08 0.08 0.08 1</specular>
+            <pbr>
+              <metal>
+                <albedo_map>model://city_assets/materials/textures/facade_1_12.png</albedo_map>
+                <roughness>.8</roughness>
+                <metalness>0</metalness>
+              </metal>
+            </pbr>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <model name="building_24_-1">
+      <static>true</static>
+      <pose>1625.0 -40.0 32.52795217963123 0 0 0</pose>
+      <link name="link">
+        <collision name="collision">
+          <geometry>
+            <box>
+              <size>44 30 65.05590435926246</size>
+            </box>
+          </geometry>
+        </collision>
+        <visual name="facade">
+          <geometry>
+            <mesh>
+              <uri>model://city_assets/meshes/building_048.dae</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>1 1 1 1</ambient>
+            <diffuse>1 1 1 1</diffuse>
+            <specular>0.08 0.08 0.08 1</specular>
+            <pbr>
+              <metal>
+                <albedo_map>model://city_assets/materials/textures/facade_0_18.png</albedo_map>
+                <roughness>.8</roughness>
+                <metalness>0</metalness>
+              </metal>
+            </pbr>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <model name="building_24_+1">
+      <static>true</static>
+      <pose>1625.0 40.0 29.14693669555566 0 0 0</pose>
+      <link name="link">
+        <collision name="collision">
+          <geometry>
+            <box>
+              <size>44 30 58.29387339111132</size>
+            </box>
+          </geometry>
+        </collision>
+        <visual name="facade">
+          <geometry>
+            <mesh>
+              <uri>model://city_assets/meshes/building_049.dae</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>1 1 1 1</ambient>
+            <diffuse>1 1 1 1</diffuse>
+            <specular>0.08 0.08 0.08 1</specular>
+            <pbr>
+              <metal>
+                <albedo_map>model://city_assets/materials/textures/facade_2_18.png</albedo_map>
+                <roughness>.8</roughness>
+                <metalness>0</metalness>
+              </metal>
+            </pbr>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <model name="building_25_-1">
+      <static>true</static>
+      <pose>1690.0 -40.0 30.497810303079845 0 0 0</pose>
+      <link name="link">
+        <collision name="collision">
+          <geometry>
+            <box>
+              <size>44 30 60.99562060615969</size>
+            </box>
+          </geometry>
+        </collision>
+        <visual name="facade">
+          <geometry>
+            <mesh>
+              <uri>model://city_assets/meshes/building_050.dae</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>1 1 1 1</ambient>
+            <diffuse>1 1 1 1</diffuse>
+            <specular>0.08 0.08 0.08 1</specular>
+            <pbr>
+              <metal>
+                <albedo_map>model://city_assets/materials/textures/facade_1_18.png</albedo_map>
+                <roughness>.8</roughness>
+                <metalness>0</metalness>
+              </metal>
+            </pbr>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <model name="building_25_+1">
+      <static>true</static>
+      <pose>1690.0 40.0 25.884669860741354 0 0 0</pose>
+      <link name="link">
+        <collision name="collision">
+          <geometry>
+            <box>
+              <size>44 30 51.76933972148271</size>
+            </box>
+          </geometry>
+        </collision>
+        <visual name="facade">
+          <geometry>
+            <mesh>
+              <uri>model://city_assets/meshes/building_051.dae</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>1 1 1 1</ambient>
+            <diffuse>1 1 1 1</diffuse>
+            <specular>0.08 0.08 0.08 1</specular>
+            <pbr>
+              <metal>
+                <albedo_map>model://city_assets/materials/textures/facade_3_18.png</albedo_map>
+                <roughness>.8</roughness>
+                <metalness>0</metalness>
+              </metal>
+            </pbr>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <model name="building_26_-1">
+      <static>true</static>
+      <pose>1755.0 -40.0 26.773575308531726 0 0 0</pose>
+      <link name="link">
+        <collision name="collision">
+          <geometry>
+            <box>
+              <size>44 30 53.54715061706345</size>
+            </box>
+          </geometry>
+        </collision>
+        <visual name="facade">
+          <geometry>
+            <mesh>
+              <uri>model://city_assets/meshes/building_052.dae</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>1 1 1 1</ambient>
+            <diffuse>1 1 1 1</diffuse>
+            <specular>0.08 0.08 0.08 1</specular>
+            <pbr>
+              <metal>
+                <albedo_map>model://city_assets/materials/textures/facade_2_18.png</albedo_map>
+                <roughness>.8</roughness>
+                <metalness>0</metalness>
+              </metal>
+            </pbr>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <model name="building_26_+1">
+      <static>true</static>
+      <pose>1755.0 40.0 28.15434904146554 0 0 0</pose>
+      <link name="link">
+        <collision name="collision">
+          <geometry>
+            <box>
+              <size>44 30 56.30869808293108</size>
+            </box>
+          </geometry>
+        </collision>
+        <visual name="facade">
+          <geometry>
+            <mesh>
+              <uri>model://city_assets/meshes/building_053.dae</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>1 1 1 1</ambient>
+            <diffuse>1 1 1 1</diffuse>
+            <specular>0.08 0.08 0.08 1</specular>
+            <pbr>
+              <metal>
+                <albedo_map>model://city_assets/materials/textures/facade_4_18.png</albedo_map>
+                <roughness>.8</roughness>
+                <metalness>0</metalness>
+              </metal>
+            </pbr>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <model name="building_27_-1">
+      <static>true</static>
+      <pose>1820.0 -40.0 27.694461879514144 0 0 0</pose>
+      <link name="link">
+        <collision name="collision">
+          <geometry>
+            <box>
+              <size>44 30 55.38892375902829</size>
+            </box>
+          </geometry>
+        </collision>
+        <visual name="facade">
+          <geometry>
+            <mesh>
+              <uri>model://city_assets/meshes/building_054.dae</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>1 1 1 1</ambient>
+            <diffuse>1 1 1 1</diffuse>
+            <specular>0.08 0.08 0.08 1</specular>
+            <pbr>
+              <metal>
+                <albedo_map>model://city_assets/materials/textures/facade_3_18.png</albedo_map>
+                <roughness>.8</roughness>
+                <metalness>0</metalness>
+              </metal>
+            </pbr>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <model name="building_27_+1">
+      <static>true</static>
+      <pose>1820.0 40.0 31.499325622718025 0 0 0</pose>
+      <link name="link">
+        <collision name="collision">
+          <geometry>
+            <box>
+              <size>44 30 62.99865124543605</size>
+            </box>
+          </geometry>
+        </collision>
+        <visual name="facade">
+          <geometry>
+            <mesh>
+              <uri>model://city_assets/meshes/building_055.dae</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>1 1 1 1</ambient>
+            <diffuse>1 1 1 1</diffuse>
+            <specular>0.08 0.08 0.08 1</specular>
+            <pbr>
+              <metal>
+                <albedo_map>model://city_assets/materials/textures/facade_5_18.png</albedo_map>
+                <roughness>.8</roughness>
+                <metalness>0</metalness>
+              </metal>
+            </pbr>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <model name="building_28_-1">
+      <static>true</static>
+      <pose>1885.0 -40.0 29.677783833179685 0 0 0</pose>
+      <link name="link">
+        <collision name="collision">
+          <geometry>
+            <box>
+              <size>44 30 59.35556766635937</size>
+            </box>
+          </geometry>
+        </collision>
+        <visual name="facade">
+          <geometry>
+            <mesh>
+              <uri>model://city_assets/meshes/building_056.dae</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>1 1 1 1</ambient>
+            <diffuse>1 1 1 1</diffuse>
+            <specular>0.08 0.08 0.08 1</specular>
+            <pbr>
+              <metal>
+                <albedo_map>model://city_assets/materials/textures/facade_4_18.png</albedo_map>
+                <roughness>.8</roughness>
+                <metalness>0</metalness>
+              </metal>
+            </pbr>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <model name="building_28_+1">
+      <static>true</static>
+      <pose>1885.0 40.0 26.701006895360628 0 0 0</pose>
+      <link name="link">
+        <collision name="collision">
+          <geometry>
+            <box>
+              <size>44 30 53.402013790721256</size>
+            </box>
+          </geometry>
+        </collision>
+        <visual name="facade">
+          <geometry>
+            <mesh>
+              <uri>model://city_assets/meshes/building_057.dae</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>1 1 1 1</ambient>
+            <diffuse>1 1 1 1</diffuse>
+            <specular>0.08 0.08 0.08 1</specular>
+            <pbr>
+              <metal>
+                <albedo_map>model://city_assets/materials/textures/facade_0_18.png</albedo_map>
+                <roughness>.8</roughness>
+                <metalness>0</metalness>
+              </metal>
+            </pbr>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <model name="background_block_0">
+      <static>true</static>
+      <pose>65.0 -112.0 16.502766336224674 0 0 0</pose>
+      <link name="link">
+        <visual name="facade">
+          <geometry>
+            <mesh>
+              <uri>model://city_assets/meshes/background_000.dae</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>1 1 1 1</ambient>
+            <diffuse>1 1 1 1</diffuse>
+            <specular>0.08 0.08 0.08 1</specular>
+            <pbr>
+              <metal>
+                <albedo_map>model://city_assets/materials/textures/facade_3_12.png</albedo_map>
+                <roughness>.8</roughness>
+                <metalness>0</metalness>
+              </metal>
+            </pbr>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <model name="background_block_1">
+      <static>true</static>
+      <pose>65.0 112.0 15.79709032083629 0 0 0</pose>
+      <link name="link">
+        <visual name="facade">
+          <geometry>
+            <mesh>
+              <uri>model://city_assets/meshes/background_001.dae</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>1 1 1 1</ambient>
+            <diffuse>1 1 1 1</diffuse>
+            <specular>0.08 0.08 0.08 1</specular>
+            <pbr>
+              <metal>
+                <albedo_map>model://city_assets/materials/textures/facade_4_12.png</albedo_map>
+                <roughness>.8</roughness>
+                <metalness>0</metalness>
+              </metal>
+            </pbr>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <model name="background_block_2">
+      <static>true</static>
+      <pose>130.0 -112.0 14.567058942892118 0 0 0</pose>
+      <link name="link">
+        <visual name="facade">
+          <geometry>
+            <mesh>
+              <uri>model://city_assets/meshes/background_002.dae</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>1 1 1 1</ambient>
+            <diffuse>1 1 1 1</diffuse>
+            <specular>0.08 0.08 0.08 1</specular>
+            <pbr>
+              <metal>
+                <albedo_map>model://city_assets/materials/textures/facade_5_12.png</albedo_map>
+                <roughness>.8</roughness>
+                <metalness>0</metalness>
+              </metal>
+            </pbr>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <model name="background_block_3">
+      <static>true</static>
+      <pose>130.0 112.0 18.753180188934742 0 0 0</pose>
+      <link name="link">
+        <visual name="facade">
+          <geometry>
+            <mesh>
+              <uri>model://city_assets/meshes/background_003.dae</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>1 1 1 1</ambient>
+            <diffuse>1 1 1 1</diffuse>
+            <specular>0.08 0.08 0.08 1</specular>
+            <pbr>
+              <metal>
+                <albedo_map>model://city_assets/materials/textures/facade_0_12.png</albedo_map>
+                <roughness>.8</roughness>
+                <metalness>0</metalness>
+              </metal>
+            </pbr>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <model name="background_block_4">
+      <static>true</static>
+      <pose>195.0 -112.0 23.09577925418759 0 0 0</pose>
+      <link name="link">
+        <visual name="facade">
+          <geometry>
+            <mesh>
+              <uri>model://city_assets/meshes/background_004.dae</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>1 1 1 1</ambient>
+            <diffuse>1 1 1 1</diffuse>
+            <specular>0.08 0.08 0.08 1</specular>
+            <pbr>
+              <metal>
+                <albedo_map>model://city_assets/materials/textures/facade_1_12.png</albedo_map>
+                <roughness>.8</roughness>
+                <metalness>0</metalness>
+              </metal>
+            </pbr>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <model name="background_block_5">
+      <static>true</static>
+      <pose>195.0 112.0 11.400902152838 0 0 0</pose>
+      <link name="link">
+        <visual name="facade">
+          <geometry>
+            <mesh>
+              <uri>model://city_assets/meshes/background_005.dae</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>1 1 1 1</ambient>
+            <diffuse>1 1 1 1</diffuse>
+            <specular>0.08 0.08 0.08 1</specular>
+            <pbr>
+              <metal>
+                <albedo_map>model://city_assets/materials/textures/facade_2_12.png</albedo_map>
+                <roughness>.8</roughness>
+                <metalness>0</metalness>
+              </metal>
+            </pbr>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <model name="background_block_6">
+      <static>true</static>
+      <pose>260.0 -112.0 23.15956163245055 0 0 0</pose>
+      <link name="link">
+        <visual name="facade">
+          <geometry>
+            <mesh>
+              <uri>model://city_assets/meshes/background_006.dae</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>1 1 1 1</ambient>
+            <diffuse>1 1 1 1</diffuse>
+            <specular>0.08 0.08 0.08 1</specular>
+            <pbr>
+              <metal>
+                <albedo_map>model://city_assets/materials/textures/facade_3_12.png</albedo_map>
+                <roughness>.8</roughness>
+                <metalness>0</metalness>
+              </metal>
+            </pbr>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <model name="background_block_7">
+      <static>true</static>
+      <pose>260.0 112.0 19.680983294118498 0 0 0</pose>
+      <link name="link">
+        <visual name="facade">
+          <geometry>
+            <mesh>
+              <uri>model://city_assets/meshes/background_007.dae</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>1 1 1 1</ambient>
+            <diffuse>1 1 1 1</diffuse>
+            <specular>0.08 0.08 0.08 1</specular>
+            <pbr>
+              <metal>
+                <albedo_map>model://city_assets/materials/textures/facade_4_12.png</albedo_map>
+                <roughness>.8</roughness>
+                <metalness>0</metalness>
+              </metal>
+            </pbr>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <model name="background_block_8">
+      <static>true</static>
+      <pose>325.0 -112.0 22.761326552501778 0 0 0</pose>
+      <link name="link">
+        <visual name="facade">
+          <geometry>
+            <mesh>
+              <uri>model://city_assets/meshes/background_008.dae</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>1 1 1 1</ambient>
+            <diffuse>1 1 1 1</diffuse>
+            <specular>0.08 0.08 0.08 1</specular>
+            <pbr>
+              <metal>
+                <albedo_map>model://city_assets/materials/textures/facade_5_12.png</albedo_map>
+                <roughness>.8</roughness>
+                <metalness>0</metalness>
+              </metal>
+            </pbr>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <model name="background_block_9">
+      <static>true</static>
+      <pose>325.0 112.0 11.722531866839498 0 0 0</pose>
+      <link name="link">
+        <visual name="facade">
+          <geometry>
+            <mesh>
+              <uri>model://city_assets/meshes/background_009.dae</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>1 1 1 1</ambient>
+            <diffuse>1 1 1 1</diffuse>
+            <specular>0.08 0.08 0.08 1</specular>
+            <pbr>
+              <metal>
+                <albedo_map>model://city_assets/materials/textures/facade_0_12.png</albedo_map>
+                <roughness>.8</roughness>
+                <metalness>0</metalness>
+              </metal>
+            </pbr>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <model name="background_block_10">
+      <static>true</static>
+      <pose>390.0 -112.0 26.28286825498258 0 0 0</pose>
+      <link name="link">
+        <visual name="facade">
+          <geometry>
+            <mesh>
+              <uri>model://city_assets/meshes/background_010.dae</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>1 1 1 1</ambient>
+            <diffuse>1 1 1 1</diffuse>
+            <specular>0.08 0.08 0.08 1</specular>
+            <pbr>
+              <metal>
+                <albedo_map>model://city_assets/materials/textures/facade_1_18.png</albedo_map>
+                <roughness>.8</roughness>
+                <metalness>0</metalness>
+              </metal>
+            </pbr>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <model name="background_block_11">
+      <static>true</static>
+      <pose>390.0 112.0 16.165486140679732 0 0 0</pose>
+      <link name="link">
+        <visual name="facade">
+          <geometry>
+            <mesh>
+              <uri>model://city_assets/meshes/background_011.dae</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>1 1 1 1</ambient>
+            <diffuse>1 1 1 1</diffuse>
+            <specular>0.08 0.08 0.08 1</specular>
+            <pbr>
+              <metal>
+                <albedo_map>model://city_assets/materials/textures/facade_2_12.png</albedo_map>
+                <roughness>.8</roughness>
+                <metalness>0</metalness>
+              </metal>
+            </pbr>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <model name="background_block_12">
+      <static>true</static>
+      <pose>455.0 -112.0 17.07343226846916 0 0 0</pose>
+      <link name="link">
+        <visual name="facade">
+          <geometry>
+            <mesh>
+              <uri>model://city_assets/meshes/background_012.dae</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>1 1 1 1</ambient>
+            <diffuse>1 1 1 1</diffuse>
+            <specular>0.08 0.08 0.08 1</specular>
+            <pbr>
+              <metal>
+                <albedo_map>model://city_assets/materials/textures/facade_3_12.png</albedo_map>
+                <roughness>.8</roughness>
+                <metalness>0</metalness>
+              </metal>
+            </pbr>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <model name="background_block_13">
+      <static>true</static>
+      <pose>455.0 112.0 16.718532436836938 0 0 0</pose>
+      <link name="link">
+        <visual name="facade">
+          <geometry>
+            <mesh>
+              <uri>model://city_assets/meshes/background_013.dae</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>1 1 1 1</ambient>
+            <diffuse>1 1 1 1</diffuse>
+            <specular>0.08 0.08 0.08 1</specular>
+            <pbr>
+              <metal>
+                <albedo_map>model://city_assets/materials/textures/facade_4_12.png</albedo_map>
+                <roughness>.8</roughness>
+                <metalness>0</metalness>
+              </metal>
+            </pbr>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <model name="background_block_14">
+      <static>true</static>
+      <pose>520.0 -111.456968704 15.38838194107403 0 0 0</pose>
+      <link name="link">
+        <visual name="facade">
+          <geometry>
+            <mesh>
+              <uri>model://city_assets/meshes/background_014.dae</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>1 1 1 1</ambient>
+            <diffuse>1 1 1 1</diffuse>
+            <specular>0.08 0.08 0.08 1</specular>
+            <pbr>
+              <metal>
+                <albedo_map>model://city_assets/materials/textures/facade_5_12.png</albedo_map>
+                <roughness>.8</roughness>
+                <metalness>0</metalness>
+              </metal>
+            </pbr>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <model name="background_block_15">
+      <static>true</static>
+      <pose>520.0 112.543031296 18.400859437178223 0 0 0</pose>
+      <link name="link">
+        <visual name="facade">
+          <geometry>
+            <mesh>
+              <uri>model://city_assets/meshes/background_015.dae</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>1 1 1 1</ambient>
+            <diffuse>1 1 1 1</diffuse>
+            <specular>0.08 0.08 0.08 1</specular>
+            <pbr>
+              <metal>
+                <albedo_map>model://city_assets/materials/textures/facade_0_12.png</albedo_map>
+                <roughness>.8</roughness>
+                <metalness>0</metalness>
+              </metal>
+            </pbr>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <model name="background_block_16">
+      <static>true</static>
+      <pose>585.0 -85.61789747200001 21.394576873667297 0 0 0</pose>
+      <link name="link">
+        <visual name="facade">
+          <geometry>
+            <mesh>
+              <uri>model://city_assets/meshes/background_016.dae</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>1 1 1 1</ambient>
+            <diffuse>1 1 1 1</diffuse>
+            <specular>0.08 0.08 0.08 1</specular>
+            <pbr>
+              <metal>
+                <albedo_map>model://city_assets/materials/textures/facade_1_12.png</albedo_map>
+                <roughness>.8</roughness>
+                <metalness>0</metalness>
+              </metal>
+            </pbr>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <model name="background_block_17">
+      <static>true</static>
+      <pose>585.0 138.382102528 16.004630353555967 0 0 0</pose>
+      <link name="link">
+        <visual name="facade">
+          <geometry>
+            <mesh>
+              <uri>model://city_assets/meshes/background_017.dae</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>1 1 1 1</ambient>
+            <diffuse>1 1 1 1</diffuse>
+            <specular>0.08 0.08 0.08 1</specular>
+            <pbr>
+              <metal>
+                <albedo_map>model://city_assets/materials/textures/facade_2_12.png</albedo_map>
+                <roughness>.8</roughness>
+                <metalness>0</metalness>
+              </metal>
+            </pbr>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <model name="background_block_18">
+      <static>true</static>
+      <pose>650.0 -30.09280000000004 20.035237398912024 0 0 0</pose>
+      <link name="link">
+        <visual name="facade">
+          <geometry>
+            <mesh>
+              <uri>model://city_assets/meshes/background_018.dae</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>1 1 1 1</ambient>
+            <diffuse>1 1 1 1</diffuse>
+            <specular>0.08 0.08 0.08 1</specular>
+            <pbr>
+              <metal>
+                <albedo_map>model://city_assets/materials/textures/facade_3_12.png</albedo_map>
+                <roughness>.8</roughness>
+                <metalness>0</metalness>
+              </metal>
+            </pbr>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <model name="background_block_19">
+      <static>true</static>
+      <pose>650.0 193.90719999999996 20.12706886229124 0 0 0</pose>
+      <link name="link">
+        <visual name="facade">
+          <geometry>
+            <mesh>
+              <uri>model://city_assets/meshes/background_019.dae</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>1 1 1 1</ambient>
+            <diffuse>1 1 1 1</diffuse>
+            <specular>0.08 0.08 0.08 1</specular>
+            <pbr>
+              <metal>
+                <albedo_map>model://city_assets/materials/textures/facade_4_12.png</albedo_map>
+                <roughness>.8</roughness>
+                <metalness>0</metalness>
+              </metal>
+            </pbr>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <model name="background_block_20">
+      <static>true</static>
+      <pose>715.0 5.359964672000032 24.97509732211502 0 0 0</pose>
+      <link name="link">
+        <visual name="facade">
+          <geometry>
+            <mesh>
+              <uri>model://city_assets/meshes/background_020.dae</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>1 1 1 1</ambient>
+            <diffuse>1 1 1 1</diffuse>
+            <specular>0.08 0.08 0.08 1</specular>
+            <pbr>
+              <metal>
+                <albedo_map>model://city_assets/materials/textures/facade_5_18.png</albedo_map>
+                <roughness>.8</roughness>
+                <metalness>0</metalness>
+              </metal>
+            </pbr>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <model name="background_block_21">
+      <static>true</static>
+      <pose>715.0 229.35996467200005 14.590641578582234 0 0 0</pose>
+      <link name="link">
+        <visual name="facade">
+          <geometry>
+            <mesh>
+              <uri>model://city_assets/meshes/background_021.dae</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>1 1 1 1</ambient>
+            <diffuse>1 1 1 1</diffuse>
+            <specular>0.08 0.08 0.08 1</specular>
+            <pbr>
+              <metal>
+                <albedo_map>model://city_assets/materials/textures/facade_0_12.png</albedo_map>
+                <roughness>.8</roughness>
+                <metalness>0</metalness>
+              </metal>
+            </pbr>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <model name="background_block_22">
+      <static>true</static>
+      <pose>780.0 8.0 18.648733617637625 0 0 0</pose>
+      <link name="link">
+        <visual name="facade">
+          <geometry>
+            <mesh>
+              <uri>model://city_assets/meshes/background_022.dae</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>1 1 1 1</ambient>
+            <diffuse>1 1 1 1</diffuse>
+            <specular>0.08 0.08 0.08 1</specular>
+            <pbr>
+              <metal>
+                <albedo_map>model://city_assets/materials/textures/facade_1_12.png</albedo_map>
+                <roughness>.8</roughness>
+                <metalness>0</metalness>
+              </metal>
+            </pbr>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <model name="background_block_23">
+      <static>true</static>
+      <pose>780.0 232.0 17.175875532002266 0 0 0</pose>
+      <link name="link">
+        <visual name="facade">
+          <geometry>
+            <mesh>
+              <uri>model://city_assets/meshes/background_023.dae</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>1 1 1 1</ambient>
+            <diffuse>1 1 1 1</diffuse>
+            <specular>0.08 0.08 0.08 1</specular>
+            <pbr>
+              <metal>
+                <albedo_map>model://city_assets/materials/textures/facade_2_12.png</albedo_map>
+                <roughness>.8</roughness>
+                <metalness>0</metalness>
+              </metal>
+            </pbr>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <model name="background_block_24">
+      <static>true</static>
+      <pose>845.0 8.0 20.275689708986853 0 0 0</pose>
+      <link name="link">
+        <visual name="facade">
+          <geometry>
+            <mesh>
+              <uri>model://city_assets/meshes/background_024.dae</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>1 1 1 1</ambient>
+            <diffuse>1 1 1 1</diffuse>
+            <specular>0.08 0.08 0.08 1</specular>
+            <pbr>
+              <metal>
+                <albedo_map>model://city_assets/materials/textures/facade_3_12.png</albedo_map>
+                <roughness>.8</roughness>
+                <metalness>0</metalness>
+              </metal>
+            </pbr>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <model name="background_block_25">
+      <static>true</static>
+      <pose>845.0 232.0 14.814982886819497 0 0 0</pose>
+      <link name="link">
+        <visual name="facade">
+          <geometry>
+            <mesh>
+              <uri>model://city_assets/meshes/background_025.dae</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>1 1 1 1</ambient>
+            <diffuse>1 1 1 1</diffuse>
+            <specular>0.08 0.08 0.08 1</specular>
+            <pbr>
+              <metal>
+                <albedo_map>model://city_assets/materials/textures/facade_4_12.png</albedo_map>
+                <roughness>.8</roughness>
+                <metalness>0</metalness>
+              </metal>
+            </pbr>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <model name="background_block_26">
+      <static>true</static>
+      <pose>910.0 8.0 25.607298975297255 0 0 0</pose>
+      <link name="link">
+        <visual name="facade">
+          <geometry>
+            <mesh>
+              <uri>model://city_assets/meshes/background_026.dae</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>1 1 1 1</ambient>
+            <diffuse>1 1 1 1</diffuse>
+            <specular>0.08 0.08 0.08 1</specular>
+            <pbr>
+              <metal>
+                <albedo_map>model://city_assets/materials/textures/facade_5_18.png</albedo_map>
+                <roughness>.8</roughness>
+                <metalness>0</metalness>
+              </metal>
+            </pbr>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <model name="background_block_27">
+      <static>true</static>
+      <pose>910.0 232.0 20.059321506485908 0 0 0</pose>
+      <link name="link">
+        <visual name="facade">
+          <geometry>
+            <mesh>
+              <uri>model://city_assets/meshes/background_027.dae</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>1 1 1 1</ambient>
+            <diffuse>1 1 1 1</diffuse>
+            <specular>0.08 0.08 0.08 1</specular>
+            <pbr>
+              <metal>
+                <albedo_map>model://city_assets/materials/textures/facade_0_12.png</albedo_map>
+                <roughness>.8</roughness>
+                <metalness>0</metalness>
+              </metal>
+            </pbr>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <model name="background_block_28">
+      <static>true</static>
+      <pose>975.0 8.0 11.195476011754652 0 0 0</pose>
+      <link name="link">
+        <visual name="facade">
+          <geometry>
+            <mesh>
+              <uri>model://city_assets/meshes/background_028.dae</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>1 1 1 1</ambient>
+            <diffuse>1 1 1 1</diffuse>
+            <specular>0.08 0.08 0.08 1</specular>
+            <pbr>
+              <metal>
+                <albedo_map>model://city_assets/materials/textures/facade_1_12.png</albedo_map>
+                <roughness>.8</roughness>
+                <metalness>0</metalness>
+              </metal>
+            </pbr>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <model name="background_block_29">
+      <static>true</static>
+      <pose>975.0 232.0 23.10708233055626 0 0 0</pose>
+      <link name="link">
+        <visual name="facade">
+          <geometry>
+            <mesh>
+              <uri>model://city_assets/meshes/background_029.dae</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>1 1 1 1</ambient>
+            <diffuse>1 1 1 1</diffuse>
+            <specular>0.08 0.08 0.08 1</specular>
+            <pbr>
+              <metal>
+                <albedo_map>model://city_assets/materials/textures/facade_2_12.png</albedo_map>
+                <roughness>.8</roughness>
+                <metalness>0</metalness>
+              </metal>
+            </pbr>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <model name="background_block_30">
+      <static>true</static>
+      <pose>1040.0 8.0 21.62629659081231 0 0 0</pose>
+      <link name="link">
+        <visual name="facade">
+          <geometry>
+            <mesh>
+              <uri>model://city_assets/meshes/background_030.dae</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>1 1 1 1</ambient>
+            <diffuse>1 1 1 1</diffuse>
+            <specular>0.08 0.08 0.08 1</specular>
+            <pbr>
+              <metal>
+                <albedo_map>model://city_assets/materials/textures/facade_3_12.png</albedo_map>
+                <roughness>.8</roughness>
+                <metalness>0</metalness>
+              </metal>
+            </pbr>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <model name="background_block_31">
+      <static>true</static>
+      <pose>1040.0 232.0 22.25645621008404 0 0 0</pose>
+      <link name="link">
+        <visual name="facade">
+          <geometry>
+            <mesh>
+              <uri>model://city_assets/meshes/background_031.dae</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>1 1 1 1</ambient>
+            <diffuse>1 1 1 1</diffuse>
+            <specular>0.08 0.08 0.08 1</specular>
+            <pbr>
+              <metal>
+                <albedo_map>model://city_assets/materials/textures/facade_4_12.png</albedo_map>
+                <roughness>.8</roughness>
+                <metalness>0</metalness>
+              </metal>
+            </pbr>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <model name="background_block_32">
+      <static>true</static>
+      <pose>1105.0 8.0 14.379467536981974 0 0 0</pose>
+      <link name="link">
+        <visual name="facade">
+          <geometry>
+            <mesh>
+              <uri>model://city_assets/meshes/background_032.dae</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>1 1 1 1</ambient>
+            <diffuse>1 1 1 1</diffuse>
+            <specular>0.08 0.08 0.08 1</specular>
+            <pbr>
+              <metal>
+                <albedo_map>model://city_assets/materials/textures/facade_5_12.png</albedo_map>
+                <roughness>.8</roughness>
+                <metalness>0</metalness>
+              </metal>
+            </pbr>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <model name="background_block_33">
+      <static>true</static>
+      <pose>1105.0 232.0 16.50683036220132 0 0 0</pose>
+      <link name="link">
+        <visual name="facade">
+          <geometry>
+            <mesh>
+              <uri>model://city_assets/meshes/background_033.dae</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>1 1 1 1</ambient>
+            <diffuse>1 1 1 1</diffuse>
+            <specular>0.08 0.08 0.08 1</specular>
+            <pbr>
+              <metal>
+                <albedo_map>model://city_assets/materials/textures/facade_0_12.png</albedo_map>
+                <roughness>.8</roughness>
+                <metalness>0</metalness>
+              </metal>
+            </pbr>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <model name="background_block_34">
+      <static>true</static>
+      <pose>1170.0 8.0 12.590470668396906 0 0 0</pose>
+      <link name="link">
+        <visual name="facade">
+          <geometry>
+            <mesh>
+              <uri>model://city_assets/meshes/background_034.dae</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>1 1 1 1</ambient>
+            <diffuse>1 1 1 1</diffuse>
+            <specular>0.08 0.08 0.08 1</specular>
+            <pbr>
+              <metal>
+                <albedo_map>model://city_assets/materials/textures/facade_1_12.png</albedo_map>
+                <roughness>.8</roughness>
+                <metalness>0</metalness>
+              </metal>
+            </pbr>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <model name="background_block_35">
+      <static>true</static>
+      <pose>1170.0 232.0 18.331810513605333 0 0 0</pose>
+      <link name="link">
+        <visual name="facade">
+          <geometry>
+            <mesh>
+              <uri>model://city_assets/meshes/background_035.dae</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>1 1 1 1</ambient>
+            <diffuse>1 1 1 1</diffuse>
+            <specular>0.08 0.08 0.08 1</specular>
+            <pbr>
+              <metal>
+                <albedo_map>model://city_assets/materials/textures/facade_2_12.png</albedo_map>
+                <roughness>.8</roughness>
+                <metalness>0</metalness>
+              </metal>
+            </pbr>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <model name="background_block_36">
+      <static>true</static>
+      <pose>1235.0 5.359964672000004 23.24944796140819 0 0 0</pose>
+      <link name="link">
+        <visual name="facade">
+          <geometry>
+            <mesh>
+              <uri>model://city_assets/meshes/background_036.dae</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>1 1 1 1</ambient>
+            <diffuse>1 1 1 1</diffuse>
+            <specular>0.08 0.08 0.08 1</specular>
+            <pbr>
+              <metal>
+                <albedo_map>model://city_assets/materials/textures/facade_3_12.png</albedo_map>
+                <roughness>.8</roughness>
+                <metalness>0</metalness>
+              </metal>
+            </pbr>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <model name="background_block_37">
+      <static>true</static>
+      <pose>1235.0 229.359964672 21.42052540043385 0 0 0</pose>
+      <link name="link">
+        <visual name="facade">
+          <geometry>
+            <mesh>
+              <uri>model://city_assets/meshes/background_037.dae</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>1 1 1 1</ambient>
+            <diffuse>1 1 1 1</diffuse>
+            <specular>0.08 0.08 0.08 1</specular>
+            <pbr>
+              <metal>
+                <albedo_map>model://city_assets/materials/textures/facade_4_12.png</albedo_map>
+                <roughness>.8</roughness>
+                <metalness>0</metalness>
+              </metal>
+            </pbr>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <model name="background_block_38">
+      <static>true</static>
+      <pose>1300.0 -30.09280000000001 21.980972175810535 0 0 0</pose>
+      <link name="link">
+        <visual name="facade">
+          <geometry>
+            <mesh>
+              <uri>model://city_assets/meshes/background_038.dae</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>1 1 1 1</ambient>
+            <diffuse>1 1 1 1</diffuse>
+            <specular>0.08 0.08 0.08 1</specular>
+            <pbr>
+              <metal>
+                <albedo_map>model://city_assets/materials/textures/facade_5_12.png</albedo_map>
+                <roughness>.8</roughness>
+                <metalness>0</metalness>
+              </metal>
+            </pbr>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <model name="background_block_39">
+      <static>true</static>
+      <pose>1300.0 193.9072 25.21451494810057 0 0 0</pose>
+      <link name="link">
+        <visual name="facade">
+          <geometry>
+            <mesh>
+              <uri>model://city_assets/meshes/background_039.dae</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>1 1 1 1</ambient>
+            <diffuse>1 1 1 1</diffuse>
+            <specular>0.08 0.08 0.08 1</specular>
+            <pbr>
+              <metal>
+                <albedo_map>model://city_assets/materials/textures/facade_0_18.png</albedo_map>
+                <roughness>.8</roughness>
+                <metalness>0</metalness>
+              </metal>
+            </pbr>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <model name="background_block_40">
+      <static>true</static>
+      <pose>1365.0 -85.61789747200001 26.369741580578854 0 0 0</pose>
+      <link name="link">
+        <visual name="facade">
+          <geometry>
+            <mesh>
+              <uri>model://city_assets/meshes/background_040.dae</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>1 1 1 1</ambient>
+            <diffuse>1 1 1 1</diffuse>
+            <specular>0.08 0.08 0.08 1</specular>
+            <pbr>
+              <metal>
+                <albedo_map>model://city_assets/materials/textures/facade_1_18.png</albedo_map>
+                <roughness>.8</roughness>
+                <metalness>0</metalness>
+              </metal>
+            </pbr>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <model name="background_block_41">
+      <static>true</static>
+      <pose>1365.0 138.382102528 12.11642463935841 0 0 0</pose>
+      <link name="link">
+        <visual name="facade">
+          <geometry>
+            <mesh>
+              <uri>model://city_assets/meshes/background_041.dae</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>1 1 1 1</ambient>
+            <diffuse>1 1 1 1</diffuse>
+            <specular>0.08 0.08 0.08 1</specular>
+            <pbr>
+              <metal>
+                <albedo_map>model://city_assets/materials/textures/facade_2_12.png</albedo_map>
+                <roughness>.8</roughness>
+                <metalness>0</metalness>
+              </metal>
+            </pbr>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <model name="background_block_42">
+      <static>true</static>
+      <pose>1430.0 -111.45696870399996 12.245334460836382 0 0 0</pose>
+      <link name="link">
+        <visual name="facade">
+          <geometry>
+            <mesh>
+              <uri>model://city_assets/meshes/background_042.dae</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>1 1 1 1</ambient>
+            <diffuse>1 1 1 1</diffuse>
+            <specular>0.08 0.08 0.08 1</specular>
+            <pbr>
+              <metal>
+                <albedo_map>model://city_assets/materials/textures/facade_3_12.png</albedo_map>
+                <roughness>.8</roughness>
+                <metalness>0</metalness>
+              </metal>
+            </pbr>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <model name="background_block_43">
+      <static>true</static>
+      <pose>1430.0 112.54303129600004 20.821019173453735 0 0 0</pose>
+      <link name="link">
+        <visual name="facade">
+          <geometry>
+            <mesh>
+              <uri>model://city_assets/meshes/background_043.dae</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>1 1 1 1</ambient>
+            <diffuse>1 1 1 1</diffuse>
+            <specular>0.08 0.08 0.08 1</specular>
+            <pbr>
+              <metal>
+                <albedo_map>model://city_assets/materials/textures/facade_4_12.png</albedo_map>
+                <roughness>.8</roughness>
+                <metalness>0</metalness>
+              </metal>
+            </pbr>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <model name="background_block_44">
+      <static>true</static>
+      <pose>1495.0 -112.0 24.910161845579417 0 0 0</pose>
+      <link name="link">
+        <visual name="facade">
+          <geometry>
+            <mesh>
+              <uri>model://city_assets/meshes/background_044.dae</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>1 1 1 1</ambient>
+            <diffuse>1 1 1 1</diffuse>
+            <specular>0.08 0.08 0.08 1</specular>
+            <pbr>
+              <metal>
+                <albedo_map>model://city_assets/materials/textures/facade_5_18.png</albedo_map>
+                <roughness>.8</roughness>
+                <metalness>0</metalness>
+              </metal>
+            </pbr>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <model name="background_block_45">
+      <static>true</static>
+      <pose>1495.0 112.0 15.688568130247912 0 0 0</pose>
+      <link name="link">
+        <visual name="facade">
+          <geometry>
+            <mesh>
+              <uri>model://city_assets/meshes/background_045.dae</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>1 1 1 1</ambient>
+            <diffuse>1 1 1 1</diffuse>
+            <specular>0.08 0.08 0.08 1</specular>
+            <pbr>
+              <metal>
+                <albedo_map>model://city_assets/materials/textures/facade_0_12.png</albedo_map>
+                <roughness>.8</roughness>
+                <metalness>0</metalness>
+              </metal>
+            </pbr>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <model name="background_block_46">
+      <static>true</static>
+      <pose>1560.0 -112.0 20.555349189862905 0 0 0</pose>
+      <link name="link">
+        <visual name="facade">
+          <geometry>
+            <mesh>
+              <uri>model://city_assets/meshes/background_046.dae</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>1 1 1 1</ambient>
+            <diffuse>1 1 1 1</diffuse>
+            <specular>0.08 0.08 0.08 1</specular>
+            <pbr>
+              <metal>
+                <albedo_map>model://city_assets/materials/textures/facade_1_12.png</albedo_map>
+                <roughness>.8</roughness>
+                <metalness>0</metalness>
+              </metal>
+            </pbr>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <model name="background_block_47">
+      <static>true</static>
+      <pose>1560.0 112.0 19.514879215750653 0 0 0</pose>
+      <link name="link">
+        <visual name="facade">
+          <geometry>
+            <mesh>
+              <uri>model://city_assets/meshes/background_047.dae</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>1 1 1 1</ambient>
+            <diffuse>1 1 1 1</diffuse>
+            <specular>0.08 0.08 0.08 1</specular>
+            <pbr>
+              <metal>
+                <albedo_map>model://city_assets/materials/textures/facade_2_12.png</albedo_map>
+                <roughness>.8</roughness>
+                <metalness>0</metalness>
+              </metal>
+            </pbr>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <model name="background_block_48">
+      <static>true</static>
+      <pose>1625.0 -112.0 20.08468263878563 0 0 0</pose>
+      <link name="link">
+        <visual name="facade">
+          <geometry>
+            <mesh>
+              <uri>model://city_assets/meshes/background_048.dae</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>1 1 1 1</ambient>
+            <diffuse>1 1 1 1</diffuse>
+            <specular>0.08 0.08 0.08 1</specular>
+            <pbr>
+              <metal>
+                <albedo_map>model://city_assets/materials/textures/facade_3_12.png</albedo_map>
+                <roughness>.8</roughness>
+                <metalness>0</metalness>
+              </metal>
+            </pbr>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <model name="background_block_49">
+      <static>true</static>
+      <pose>1625.0 112.0 25.51400495460787 0 0 0</pose>
+      <link name="link">
+        <visual name="facade">
+          <geometry>
+            <mesh>
+              <uri>model://city_assets/meshes/background_049.dae</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>1 1 1 1</ambient>
+            <diffuse>1 1 1 1</diffuse>
+            <specular>0.08 0.08 0.08 1</specular>
+            <pbr>
+              <metal>
+                <albedo_map>model://city_assets/materials/textures/facade_4_18.png</albedo_map>
+                <roughness>.8</roughness>
+                <metalness>0</metalness>
+              </metal>
+            </pbr>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <model name="background_block_50">
+      <static>true</static>
+      <pose>1690.0 -112.0 14.30516384498413 0 0 0</pose>
+      <link name="link">
+        <visual name="facade">
+          <geometry>
+            <mesh>
+              <uri>model://city_assets/meshes/background_050.dae</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>1 1 1 1</ambient>
+            <diffuse>1 1 1 1</diffuse>
+            <specular>0.08 0.08 0.08 1</specular>
+            <pbr>
+              <metal>
+                <albedo_map>model://city_assets/materials/textures/facade_5_12.png</albedo_map>
+                <roughness>.8</roughness>
+                <metalness>0</metalness>
+              </metal>
+            </pbr>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <model name="background_block_51">
+      <static>true</static>
+      <pose>1690.0 112.0 21.047545378010568 0 0 0</pose>
+      <link name="link">
+        <visual name="facade">
+          <geometry>
+            <mesh>
+              <uri>model://city_assets/meshes/background_051.dae</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>1 1 1 1</ambient>
+            <diffuse>1 1 1 1</diffuse>
+            <specular>0.08 0.08 0.08 1</specular>
+            <pbr>
+              <metal>
+                <albedo_map>model://city_assets/materials/textures/facade_0_12.png</albedo_map>
+                <roughness>.8</roughness>
+                <metalness>0</metalness>
+              </metal>
+            </pbr>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <model name="background_block_52">
+      <static>true</static>
+      <pose>1755.0 -112.0 26.25415914094969 0 0 0</pose>
+      <link name="link">
+        <visual name="facade">
+          <geometry>
+            <mesh>
+              <uri>model://city_assets/meshes/background_052.dae</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>1 1 1 1</ambient>
+            <diffuse>1 1 1 1</diffuse>
+            <specular>0.08 0.08 0.08 1</specular>
+            <pbr>
+              <metal>
+                <albedo_map>model://city_assets/materials/textures/facade_1_18.png</albedo_map>
+                <roughness>.8</roughness>
+                <metalness>0</metalness>
+              </metal>
+            </pbr>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <model name="background_block_53">
+      <static>true</static>
+      <pose>1755.0 112.0 25.772540855980665 0 0 0</pose>
+      <link name="link">
+        <visual name="facade">
+          <geometry>
+            <mesh>
+              <uri>model://city_assets/meshes/background_053.dae</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>1 1 1 1</ambient>
+            <diffuse>1 1 1 1</diffuse>
+            <specular>0.08 0.08 0.08 1</specular>
+            <pbr>
+              <metal>
+                <albedo_map>model://city_assets/materials/textures/facade_2_18.png</albedo_map>
+                <roughness>.8</roughness>
+                <metalness>0</metalness>
+              </metal>
+            </pbr>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <model name="background_block_54">
+      <static>true</static>
+      <pose>1820.0 -112.0 12.591745647215596 0 0 0</pose>
+      <link name="link">
+        <visual name="facade">
+          <geometry>
+            <mesh>
+              <uri>model://city_assets/meshes/background_054.dae</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>1 1 1 1</ambient>
+            <diffuse>1 1 1 1</diffuse>
+            <specular>0.08 0.08 0.08 1</specular>
+            <pbr>
+              <metal>
+                <albedo_map>model://city_assets/materials/textures/facade_3_12.png</albedo_map>
+                <roughness>.8</roughness>
+                <metalness>0</metalness>
+              </metal>
+            </pbr>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <model name="background_block_55">
+      <static>true</static>
+      <pose>1820.0 112.0 13.663432639717103 0 0 0</pose>
+      <link name="link">
+        <visual name="facade">
+          <geometry>
+            <mesh>
+              <uri>model://city_assets/meshes/background_055.dae</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>1 1 1 1</ambient>
+            <diffuse>1 1 1 1</diffuse>
+            <specular>0.08 0.08 0.08 1</specular>
+            <pbr>
+              <metal>
+                <albedo_map>model://city_assets/materials/textures/facade_4_12.png</albedo_map>
+                <roughness>.8</roughness>
+                <metalness>0</metalness>
+              </metal>
+            </pbr>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <model name="background_block_56">
+      <static>true</static>
+      <pose>1885.0 -112.0 22.281638027133646 0 0 0</pose>
+      <link name="link">
+        <visual name="facade">
+          <geometry>
+            <mesh>
+              <uri>model://city_assets/meshes/background_056.dae</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>1 1 1 1</ambient>
+            <diffuse>1 1 1 1</diffuse>
+            <specular>0.08 0.08 0.08 1</specular>
+            <pbr>
+              <metal>
+                <albedo_map>model://city_assets/materials/textures/facade_5_12.png</albedo_map>
+                <roughness>.8</roughness>
+                <metalness>0</metalness>
+              </metal>
+            </pbr>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <model name="background_block_57">
+      <static>true</static>
+      <pose>1885.0 112.0 21.15997902318334 0 0 0</pose>
+      <link name="link">
+        <visual name="facade">
+          <geometry>
+            <mesh>
+              <uri>model://city_assets/meshes/background_057.dae</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>1 1 1 1</ambient>
+            <diffuse>1 1 1 1</diffuse>
+            <specular>0.08 0.08 0.08 1</specular>
+            <pbr>
+              <metal>
+                <albedo_map>model://city_assets/materials/textures/facade_0_12.png</albedo_map>
+                <roughness>.8</roughness>
+                <metalness>0</metalness>
+              </metal>
+            </pbr>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <model name="rooftop_equipment">
+      <static>true</static>
+      <link name="link">
+        <visual name="roofs">
+          <geometry>
+            <mesh>
+              <uri>model://city_assets/meshes/rooftops.dae</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>0.45 0.49 0.51 1</ambient>
+            <diffuse>0.45 0.49 0.51 1</diffuse>
+            <specular>0.08 0.08 0.08 1</specular>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <model name="city_streets_and_furniture">
+      <static>true</static>
+      <link name="link">
+        <visual name="road">
+          <geometry>
+            <mesh>
+              <uri>model://city_assets/meshes/road.dae</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>0.16 0.18 0.20 1</ambient>
+            <diffuse>0.16 0.18 0.20 1</diffuse>
+            <specular>0.08 0.08 0.08 1</specular>
+          </material>
+        </visual>
+        <visual name="sidewalk">
+          <geometry>
+            <mesh>
+              <uri>model://city_assets/meshes/sidewalk.dae</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>0.68 0.68 0.64 1</ambient>
+            <diffuse>0.68 0.68 0.64 1</diffuse>
+            <specular>0.08 0.08 0.08 1</specular>
+          </material>
+        </visual>
+        <visual name="curb">
+          <geometry>
+            <mesh>
+              <uri>model://city_assets/meshes/curb.dae</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>0.82 0.82 0.77 1</ambient>
+            <diffuse>0.82 0.82 0.77 1</diffuse>
+            <specular>0.08 0.08 0.08 1</specular>
+          </material>
+        </visual>
+        <visual name="white">
+          <geometry>
+            <mesh>
+              <uri>model://city_assets/meshes/white.dae</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>0.94 0.95 0.91 1</ambient>
+            <diffuse>0.94 0.95 0.91 1</diffuse>
+            <specular>0.08 0.08 0.08 1</specular>
+          </material>
+        </visual>
+        <visual name="green">
+          <geometry>
+            <mesh>
+              <uri>model://city_assets/meshes/green.dae</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>0.29 0.43 0.28 1</ambient>
+            <diffuse>0.29 0.43 0.28 1</diffuse>
+            <specular>0.08 0.08 0.08 1</specular>
+          </material>
+        </visual>
+        <visual name="trunk">
+          <geometry>
+            <mesh>
+              <uri>model://city_assets/meshes/trunk.dae</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>0.31 0.23 0.17 1</ambient>
+            <diffuse>0.31 0.23 0.17 1</diffuse>
+            <specular>0.08 0.08 0.08 1</specular>
+          </material>
+        </visual>
+        <visual name="leaf_light">
+          <geometry>
+            <mesh>
+              <uri>model://city_assets/meshes/leaf_light.dae</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>0.30 0.47 0.23 1</ambient>
+            <diffuse>0.30 0.47 0.23 1</diffuse>
+            <specular>0.08 0.08 0.08 1</specular>
+          </material>
+        </visual>
+        <visual name="leaf_dark">
+          <geometry>
+            <mesh>
+              <uri>model://city_assets/meshes/leaf_dark.dae</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>0.18 0.35 0.23 1</ambient>
+            <diffuse>0.18 0.35 0.23 1</diffuse>
+            <specular>0.08 0.08 0.08 1</specular>
+          </material>
+        </visual>
+        <visual name="lamp">
+          <geometry>
+            <mesh>
+              <uri>model://city_assets/meshes/lamp.dae</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>0.27 0.32 0.35 1</ambient>
+            <diffuse>0.27 0.32 0.35 1</diffuse>
+            <specular>0.08 0.08 0.08 1</specular>
+          </material>
+        </visual>
+        <visual name="lamp_light">
+          <geometry>
+            <mesh>
+              <uri>model://city_assets/meshes/lamp_light.dae</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>0.88 0.93 0.90 1</ambient>
+            <diffuse>0.88 0.93 0.90 1</diffuse>
+            <specular>0.08 0.08 0.08 1</specular>
+            <emissive>0.88 0.93 0.90 1</emissive>
+          </material>
+        </visual>
+        <visual name="car_blue">
+          <geometry>
+            <mesh>
+              <uri>model://city_assets/meshes/car_blue.dae</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>0.17 0.32 0.46 1</ambient>
+            <diffuse>0.17 0.32 0.46 1</diffuse>
+            <specular>0.08 0.08 0.08 1</specular>
+          </material>
+        </visual>
+        <visual name="car_gray">
+          <geometry>
+            <mesh>
+              <uri>model://city_assets/meshes/car_gray.dae</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>0.34 0.37 0.4 1</ambient>
+            <diffuse>0.34 0.37 0.4 1</diffuse>
+            <specular>0.08 0.08 0.08 1</specular>
+          </material>
+        </visual>
+        <visual name="glass">
+          <geometry>
+            <mesh>
+              <uri>model://city_assets/meshes/glass.dae</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>0.16 0.25 0.30 1</ambient>
+            <diffuse>0.16 0.25 0.30 1</diffuse>
+            <specular>0.08 0.08 0.08 1</specular>
+          </material>
+        </visual>
+        <visual name="tyres">
+          <geometry>
+            <mesh>
+              <uri>model://city_assets/meshes/tyres.dae</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>0.07 0.08 0.09 1</ambient>
+            <diffuse>0.07 0.08 0.09 1</diffuse>
+            <specular>0.08 0.08 0.08 1</specular>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <model name="start_landing_platform">
+      <static>true</static>
+      <link name="link">
+        <visual name="concrete_platform">
+          <geometry>
+            <mesh>
+              <uri>model://city_assets/meshes/pad_base_start.dae</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>0.72 0.75 0.74 1</ambient>
+            <diffuse>0.72 0.75 0.74 1</diffuse>
+            <specular>0.08 0.08 0.08 1</specular>
+          </material>
+        </visual>
+        <collision name="platform_ground_contact">
+          <pose>0.0 0.0 -0.10 0 0 0</pose>
+          <geometry>
+            <box>
+              <size>24 24 .20</size>
+            </box>
+          </geometry>
+        </collision>
+        <visual name="marked_deck">
+          <geometry>
+            <mesh>
+              <uri>model://city_assets/meshes/pad_deck_start.dae</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>1 1 1 1</ambient>
+            <diffuse>1 1 1 1</diffuse>
+            <specular>0.08 0.08 0.08 1</specular>
+            <pbr>
+              <metal>
+                <albedo_map>model://city_assets/materials/textures/pad_start.png</albedo_map>
+                <roughness>.8</roughness>
+                <metalness>0</metalness>
+              </metal>
+            </pbr>
+          </material>
+        </visual>
+        <visual name="sign_frame">
+          <geometry>
+            <mesh>
+              <uri>model://city_assets/meshes/pad_frame_start.dae</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>0.26 0.32 0.36 1</ambient>
+            <diffuse>0.26 0.32 0.36 1</diffuse>
+            <specular>0.08 0.08 0.08 1</specular>
+          </material>
+        </visual>
+        <visual name="pad_beacons">
+          <geometry>
+            <mesh>
+              <uri>model://city_assets/meshes/pad_lights_start.dae</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>0.12 0.8 0.55 1</ambient>
+            <diffuse>0.12 0.8 0.55 1</diffuse>
+            <specular>0.08 0.08 0.08 1</specular>
+            <emissive>0.12 0.8 0.55 1</emissive>
+          </material>
+        </visual>
+        <visual name="bilingual_sign">
+          <geometry>
+            <mesh>
+              <uri>model://city_assets/meshes/pad_sign_start.dae</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>1 1 1 1</ambient>
+            <diffuse>1 1 1 1</diffuse>
+            <specular>0.08 0.08 0.08 1</specular>
+            <pbr>
+              <metal>
+                <albedo_map>model://city_assets/materials/textures/sign_start.png</albedo_map>
+                <roughness>.8</roughness>
+                <metalness>0</metalness>
+              </metal>
+            </pbr>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <model name="finish_landing_platform">
+      <static>true</static>
+      <link name="link">
+        <visual name="concrete_platform">
+          <geometry>
+            <mesh>
+              <uri>model://city_assets/meshes/pad_base_finish.dae</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>0.72 0.75 0.74 1</ambient>
+            <diffuse>0.72 0.75 0.74 1</diffuse>
+            <specular>0.08 0.08 0.08 1</specular>
+          </material>
+        </visual>
+        <collision name="platform_ground_contact">
+          <pose>1950.0000000000002 0.0 -0.10 0 0 0</pose>
+          <geometry>
+            <box>
+              <size>24 24 .20</size>
+            </box>
+          </geometry>
+        </collision>
+        <visual name="marked_deck">
+          <geometry>
+            <mesh>
+              <uri>model://city_assets/meshes/pad_deck_finish.dae</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>1 1 1 1</ambient>
+            <diffuse>1 1 1 1</diffuse>
+            <specular>0.08 0.08 0.08 1</specular>
+            <pbr>
+              <metal>
+                <albedo_map>model://city_assets/materials/textures/pad_finish.png</albedo_map>
+                <roughness>.8</roughness>
+                <metalness>0</metalness>
+              </metal>
+            </pbr>
+          </material>
+        </visual>
+        <visual name="sign_frame">
+          <geometry>
+            <mesh>
+              <uri>model://city_assets/meshes/pad_frame_finish.dae</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>0.26 0.32 0.36 1</ambient>
+            <diffuse>0.26 0.32 0.36 1</diffuse>
+            <specular>0.08 0.08 0.08 1</specular>
+          </material>
+        </visual>
+        <visual name="pad_beacons">
+          <geometry>
+            <mesh>
+              <uri>model://city_assets/meshes/pad_lights_finish.dae</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>0.15 0.48 0.95 1</ambient>
+            <diffuse>0.15 0.48 0.95 1</diffuse>
+            <specular>0.08 0.08 0.08 1</specular>
+            <emissive>0.15 0.48 0.95 1</emissive>
+          </material>
+        </visual>
+        <visual name="bilingual_sign">
+          <geometry>
+            <mesh>
+              <uri>model://city_assets/meshes/pad_sign_finish.dae</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>1 1 1 1</ambient>
+            <diffuse>1 1 1 1</diffuse>
+            <specular>0.08 0.08 0.08 1</specular>
+            <pbr>
+              <metal>
+                <albedo_map>model://city_assets/materials/textures/sign_finish.png</albedo_map>
+                <roughness>.8</roughness>
+                <metalness>0</metalness>
+              </metal>
+            </pbr>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <physics name="replay_physics" type="ignored">
+      <max_step_size>0.01</max_step_size>
+      <real_time_factor>1.0</real_time_factor>
+    </physics>
+    <include>
+      <uri>model://navigation_x500</uri>
+      <name>navigation_uav</name>
+      <static>false</static>
+      <pose>0 0 0.25 0 0 0</pose>
+      <plugin filename="gz-sim-python-system-loader-system" name="gz::sim::systems::PythonSystemLoader">
+        <module_name>usv_navigation.gazebo_replay</module_name>
+      </plugin>
+      <plugin filename="gz-sim-pose-publisher-system" name="gz::sim::systems::PosePublisher">
+        <publish_model_pose>true</publish_model_pose>
+        <publish_link_pose>false</publish_link_pose>
+        <use_pose_vector_msg>true</use_pose_vector_msg>
+        <update_frequency>20</update_frequency>
+      </plugin>
+    </include>
+    <gui>
+      <camera name="overview">
+        <pose>-90 -150 130 0 0.55 0.7</pose>
+      </camera>
+    </gui>
+  </world>
+</sdf>

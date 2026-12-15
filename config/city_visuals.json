@@ -1,0 +1,10 @@
+{
+  "show_route_markers": false,
+  "road_width_m": 18,
+  "sidewalk_width_m": 5,
+  "background_buildings": true,
+  "street_trees": true,
+  "parked_cars": true,
+  "start_pad_label": "起点 · 起飞区",
+  "finish_pad_label": "终点 · 降落区"
+}

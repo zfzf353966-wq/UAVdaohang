@@ -1,0 +1,7 @@
+{
+  "parts": 31,
+  "bytes": 1444747394,
+  "sha256": "8a16d79b2c7dbd6945cdd7cdbb163d894684563ef8fa07e31e8fdd6231047200",
+  "source": "/home/gbc/projects/UAVdaohang",
+  "note": "Symlinks are preserved, not followed. PX4-Autopilot is an external dependency."
+}

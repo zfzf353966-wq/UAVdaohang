@@ -1,0 +1,20 @@
+{
+  "keyframe_hz": 2,
+  "window_frames": 4,
+  "max_features": 80,
+  "minimum_features": 12,
+  "pixel_sigma_for_filter": 1.0,
+  "minimum_parallax_deg": 0.3,
+  "minimum_depth_m": 1.0,
+  "maximum_depth_m": 300,
+  "maximum_reprojection_px": 4,
+  "feature_gate_probability": 0.999,
+  "feedback_time_constant_s": 1.5,
+  "maximum_position_feedback_mps": 2.0,
+  "recovery_duration_s": 12,
+  "smooth_velocity_attitude": true,
+  "velocity_feedback_time_constant_s": 0.1,
+  "attitude_feedback_time_constant_s": 0.1,
+  "maximum_velocity_feedback_mps2": 2.0,
+  "maximum_attitude_feedback_degps": 2.0
+}

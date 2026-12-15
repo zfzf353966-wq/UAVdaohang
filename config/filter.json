@@ -1,0 +1,11 @@
+{
+  "initial_position_enu_m": [0, 0, 0.25],
+  "initial_velocity_enu_mps": [0, 0, 0],
+  "initial_quaternion_xyzw": [0, 0, 0, 1],
+  "initial_position_std_m": 1,
+  "initial_velocity_std_mps": 0.2,
+  "initial_attitude_std_deg": 0.2,
+  "initial_accel_bias_std_mps2": 0.03,
+  "initial_gyro_bias_std_degph": 30,
+  "gnss_covariance_scale": 1
+}

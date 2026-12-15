@@ -1,0 +1,12 @@
+{
+  "duration_s": 600,
+  "imu_hz": 50,
+  "camera_hz": 10,
+  "gnss_hz": 1,
+  "east_distance_m": 1950,
+  "flight_height_m": 25,
+  "takeoff_s": 60,
+  "speed_ramp_s": 30,
+  "gnss_outages_s": [[180, 240], [420, 480]],
+  "seed": 2026
+}

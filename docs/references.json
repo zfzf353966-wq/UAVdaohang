@@ -1,0 +1,134 @@
+[
+  {
+    "id": 1,
+    "year": 2007,
+    "authors": "A. I. Mourikis; S. I. Roumeliotis",
+    "title": "A Multi-State Constraint Kalman Filter for Vision-aided Inertial Navigation",
+    "venue": "ICRA 2007; author technical report precursor, 2006",
+    "url": "https://intra.ece.ucr.edu/~mourikis/tech_reports/TR_MSCKF.pdf",
+    "method": "维护多个历史相机位姿，以特征观测构造跨帧几何约束，并通过零空间消去未知三维特征。",
+    "conclusion": "提供不将全部路标加入滤波状态的视觉惯性估计路线，是本项目随机克隆与特征消元设计的主要理论参考。",
+    "limitation": "线性化、特征几何与协方差一致性仍需关注；本项目没有复现完整原系统。"
+  },
+  {
+    "id": 2,
+    "year": 2011,
+    "authors": "E. Rublee; V. Rabaud; K. Konolige; G. Bradski",
+    "title": "ORB: An Efficient Alternative to SIFT or SURF",
+    "venue": "ICCV 2011",
+    "url": "https://doi.org/10.1109/ICCV.2011.6126544",
+    "method": "结合带方向的 FAST 角点与旋转处理的二进制描述子，降低特征描述及匹配计算开销。",
+    "conclusion": "为课程要求中的特征提取与匹配理论提供基础，但本项目实际使用仿真给出的像素和正确特征标识。",
+    "limitation": "不能把理想对应关系实验解释为 ORB 在低纹理、模糊或重复建筑纹理中的性能。"
+  },
+  {
+    "id": 3,
+    "year": 2017,
+    "authors": "C. Forster; L. Carlone; F. Dellaert; D. Scaramuzza",
+    "title": "On-Manifold Preintegration for Real-Time Visual-Inertial Odometry",
+    "venue": "IEEE Transactions on Robotics; arXiv precursor 2015",
+    "url": "https://arxiv.org/abs/1512.02363",
+    "method": "在旋转流形上预积分高频惯性量测，将关键帧之间的惯性信息压缩为相对运动因子。",
+    "conclusion": "说明高频 IMU 与低频关键帧可以通过严谨的噪声传播衔接，为后续滑窗优化提供参考。",
+    "limitation": "本项目采用逐样本滤波机械编排，没有实现该文的预积分优化器，不能宣称其精度收益。"
+  },
+  {
+    "id": 4,
+    "year": 2018,
+    "authors": "T. Qin; P. Li; S. Shen",
+    "title": "VINS-Mono: A Robust and Versatile Monocular Visual-Inertial State Estimator",
+    "venue": "IEEE Transactions on Robotics; arXiv precursor 2017",
+    "url": "https://arxiv.org/abs/1708.03852",
+    "method": "通过初始化、预积分惯性信息和视觉重投影构建紧耦合优化，并包含失效恢复与重定位。",
+    "conclusion": "强调单目尺度、重力方向及初始化的重要性，本题不能把无尺度两帧平移直接当米制位移。",
+    "limitation": "完整系统的标定、优化及闭环模块超出本课程当前实现范围。"
+  },
+  {
+    "id": 5,
+    "year": 2020,
+    "authors": "P. Geneva; K. Eckenhoff; W. Lee; Y. Yang; G. Huang",
+    "title": "OpenVINS: A Research Platform for Visual-Inertial Estimation",
+    "venue": "ICRA 2020",
+    "url": "https://yangyulin.net/papers/2020_icra_ov.pdf",
+    "method": "提供模块化视觉惯性滤波、随机克隆、标定、不同特征表示和一致性处理的研究平台。",
+    "conclusion": "其公开推导有助于核对相机雅可比、特征初始化与零空间投影，本项目核心代码自行编写。",
+    "limitation": "本项目没有实现其完整 FEJ、在线标定或实时图像跟踪，不能视为 OpenVINS 性能复现。"
+  },
+  {
+    "id": 6,
+    "year": 2022,
+    "authors": "L. von Stumberg; D. Cremers",
+    "title": "DM-VIO: Delayed Marginalization Visual-Inertial Odometry",
+    "venue": "IEEE Robotics and Automation Letters 7(2), 2022",
+    "url": "https://arxiv.org/abs/2201.04114",
+    "method": "通过延迟边缘化和位姿图束调整处理单目惯性初始化与尺度变化下的先验问题。",
+    "conclusion": "说明尺度与线性化先验需要联合考虑，不能通过一次任意尺度赋值解决所有后续问题。",
+    "limitation": "优化式边缘化结构与本项目滤波架构不同，不能直接套用其实验结论。"
+  },
+  {
+    "id": 7,
+    "year": 2022,
+    "authors": "X. Lang; J. Lv; J. Huang; Y. Ma; Y. Liu; X. Zuo",
+    "title": "Ctrl-VIO: Continuous-Time Visual-Inertial Odometry for Rolling Shutter Cameras",
+    "venue": "IEEE Robotics and Automation Letters 7(4), 2022",
+    "url": "https://arxiv.org/abs/2208.12008",
+    "method": "用连续时间轨迹处理异步惯性数据和滚动快门成像，并估计相关时间参数。",
+    "conclusion": "提示传感器时间轴与成像时序是系统模型的一部分，不能仅增加传感器数量而忽略同步。",
+    "limitation": "本题采用同步全局曝光的稀疏像素模型，没有验证滚动快门和真实时延。"
+  },
+  {
+    "id": 8,
+    "year": 2023,
+    "authors": "Z. Teed; L. Lipson; J. Deng",
+    "title": "Deep Patch Visual Odometry",
+    "venue": "NeurIPS 2023; arXiv precursor 2022",
+    "url": "https://papers.neurips.cc/paper_files/paper/2023/hash/7ac484b0f1a1719ad5be9aa8c8455fbb-Abstract-Conference.html",
+    "method": "将图像块跟踪与可微束调整结合，以稀疏图像块建立视觉运动估计。",
+    "conclusion": "提供改进视觉前端与计算效率的研究方向，与传统手工特征形成对照。",
+    "limitation": "这是视觉里程计工作；单目图像本身的尺度歧义仍需额外信息，学习方法也需要训练与算力。"
+  },
+  {
+    "id": 9,
+    "year": 2024,
+    "authors": "Y. Zhou; X. Li; S. Li; X. Wang; S. Feng; Y. Tan",
+    "title": "DBA-Fusion: Tightly Integrating Deep Dense Visual Bundle Adjustment with Multiple Sensors for Large-Scale Localization and Mapping",
+    "venue": "IEEE Robotics and Automation Letters 9(7), 2024, 6138–6145; arXiv:2403.13714",
+    "url": "https://arxiv.org/abs/2403.13714",
+    "method": "将深度稠密束调整信息与惯性、GNSS 等传感器放入支持边缘化的因子图。",
+    "conclusion": "说明相对视觉约束与全局卫星信息可以在统一估计框架中结合。",
+    "limitation": "其深度模型及因子图没有在本项目运行，参考它只能支持改进方向讨论。"
+  },
+  {
+    "id": 10,
+    "year": 2024,
+    "authors": "X. Peng; Z. Liu; W. Li; P. Tan; S. Cho; Q. Wang",
+    "title": "DVI-SLAM: A Dual Visual Inertial SLAM Network",
+    "venue": "ICRA 2024; arXiv precursor 2023",
+    "url": "https://arxiv.org/abs/2309.13814",
+    "method": "结合光度与重投影视觉因子，并在网络结构中融合惯性信息与置信度估计。",
+    "conclusion": "表明不同视觉信息的可靠性可以被显式建模，启发本题对视觉失效进行判断而非持续强制更新。",
+    "limitation": "学习到的置信度与数据分布有关，不能替代本题中对遮挡、视差和协方差的独立验证。"
+  },
+  {
+    "id": 13,
+    "year": 2017,
+    "authors": "J. Solà",
+    "title": "Quaternion kinematics for the error-state Kalman filter",
+    "venue": "arXiv:1711.02508, 2017",
+    "url": "https://arxiv.org/abs/1711.02508",
+    "method": "系统整理三维旋转、四元数、小扰动及惯性误差状态滤波的运动学推导。",
+    "conclusion": "强调左右扰动定义、姿态注入与误差重置须一致，为本项目右乘误差及雅可比核对提供理论基础。",
+    "limitation": "属于旋转与估计理论文献，不提供本项目城市任务的精度保证；本实现采用局部平面及小角度近似。"
+  },
+  {
+    "id": 14,
+    "year": 2023,
+    "authors": "N. Boguspayev; D. Akhmedov; A. Raskaliyev; A. Kim; A. Sukhenko",
+    "title": "A Comprehensive Review of GNSS/INS Integration Techniques for Land and Air Vehicle Applications",
+    "venue": "Applied Sciences 13(8), 4819, 2023",
+    "url": "https://www.mdpi.com/2076-3417/13/8/4819",
+    "method": "比较松组合、紧组合和深组合，归纳捷联机械编排、惯性误差建模及GNSS缺失或低质量下的融合问题。",
+    "conclusion": "为本题采用位置级松组合及在中断时引入额外相对观测提供架构依据，明确不同耦合级别的数据接口。",
+    "limitation": "综述涉及多种平台与模型，不能直接借用其中其他系统的结果；本项目只用GNSS位置且未实现原始卫星观测紧组合。"
+  }
+]

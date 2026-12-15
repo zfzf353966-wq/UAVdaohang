@@ -1,0 +1,27 @@
+{
+  "dependencies": [
+    {
+      "name": "PX4 SITL",
+      "source": "/home/gbc/projects/PX4-Autopilot",
+      "usage": "Existing installed external software; no source files or build modified"
+    },
+    {
+      "name": "px4_msgs built package",
+      "copied_from": "/home/gbc/projects/multi_uav_payload_transport/install/px4_msgs",
+      "destination": ".deps/px4_msgs",
+      "usage": "Matching generated ROS 2 Humble message bindings; symlinks materialized"
+    },
+    {
+      "name": "Micro XRCE-DDS Agent v2.4.2",
+      "copied_from": "/home/gbc/projects/multi_uav_payload_transport/.deps/micro_xrce_agent_v2.4.2/install",
+      "destination": ".deps/xrce_agent",
+      "license_file": ".deps/xrce_agent/LICENSE"
+    }
+  ],
+  "implementation_references": [
+    "scripts/run_three_px4.bash",
+    "scripts/setup_env.bash",
+    "logistics_planner/offboard_mission.py"
+  ],
+  "note": "Reference filenames above belong to the original multi_uav_payload_transport project; new single-vehicle control and launcher implemented in this project."
+}
